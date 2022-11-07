@@ -1,5 +1,8 @@
 ¡Bienvenidos a la wiki de decide-trebujena!
 
+## Común
+![Gestión de dependencias](https://user-images.githubusercontent.com/80257800/200405449-900e308e-b916-40ad-902f-402f59bd71db.png)
+
 ## decide-part-trebujena-1
 
 ## decide-part-trebujena-2
@@ -7,4 +10,4 @@
 * Diario de Equipo
 
 ## decide-part-trebujena-3
-![Gestión de dependencias](https://user-images.githubusercontent.com/80257800/200405449-900e308e-b916-40ad-902f-402f59bd71db.png)
+
