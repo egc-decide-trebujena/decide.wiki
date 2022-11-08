@@ -7,7 +7,7 @@
 
 ## decide-part-trebujena-2
 * [Documento de Proyecto](https://github.com/egc-decide-trebujena/decide/wiki/dedice-part-trebujena-2-Documento-de-Proyecto)
-* Diario de Equipo
+* [Diario de Equipo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-2-Diario-del-Equipo)
 
 ## decide-part-trebujena-3
 
