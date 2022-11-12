@@ -20,12 +20,12 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -- | :--: | :--: | :--: | :--: | :--: | -- |
-| [Borrego Conde, Jaime]() | HH | CC | LoC | TT | II | Descripción breve |
-| Campos Gil, Antonio | HH | CC | LoC | TT | II | Descripción breve |
-| Martínez Fernández, Gonzalo | HH | CC | LoC | TT | II | Descripción breve |
-| Moscoso Bernal, Jaime | HH | CC | LoC | TT | II | Descripción breve |
-| Muñoz Pérez, Enrique | HH | CC | LoC | TT | II | Descripción breve |
-| Sánchez Mayorga, Alejandro | HH | CC | LoC | TT | II | Descripción breve |
+| [Borrego Conde, Jaime](https://github.com/JaimeBorregoConde) | HH | CC | LoC | TT | II | Descripción breve |
+| [Campos Gil, Antonio](https://github.com/AntoCampos12) | HH | CC | LoC | TT | II | Descripción breve |
+| [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2) | HH | CC | LoC | TT | II | Descripción breve |
+| [Moscoso Bernal, Jaime](https://github.com/jaimemosber) | HH | CC | LoC | TT | II | Descripción breve |
+| [Muñoz Pérez, Enrique](https://github.com/enrmp) | HH | CC | LoC | TT | II | Descripción breve |
+| [Sánchez Mayorga, Alejandro](https://github.com/alexsm01) | HH | CC | LoC | TT | II | Descripción breve |
 | **TOTAL** | | | | | | | |
 
 ## Integración con otros equipos
