@@ -18,9 +18,24 @@
 # Documento de Proyecto
 ## Indicadores del proyecto
 
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
+| -- | :--: | :--: | :--: | :--: | :--: | -- |
+| [Borrego Conde, Jaime]() | HH | CC | LoC | TT | II | Descripción breve |
+| Campos Gil, Antonio | HH | CC | LoC | TT | II | Descripción breve |
+| Martínez Fernández, Gonzalo | HH | CC | LoC | TT | II | Descripción breve |
+| Moscoso Bernal, Jaime | HH | CC | LoC | TT | II | Descripción breve |
+| Muñoz Pérez, Enrique | HH | CC | LoC | TT | II | Descripción breve |
+| Sánchez Mayorga, Alejandro | HH | CC | LoC | TT | II | Descripción breve |
+| **TOTAL** | | | | | | | |
+
 ## Integración con otros equipos
 
+- [decide-art-trebujena-1](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-1): la integración se ha dado principalmente con nuestra aportación en Diseño, pues nos encargamos de reestructurar la interfaz gráfica de su módulo de Autenticación en cuanto a usabilidad y accesibilidad. A su vez, ellos se encargan de traducir nuestras interfaces.
+- [decide-part-trebujena-3](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-3): la integración con este equipo se da en el rediseño de su interfaz de Visualización para hacerla más accesible y usable.
+
 ## Resumen ejecutivo
+
+
 
 ## Descripción del sistema
 
