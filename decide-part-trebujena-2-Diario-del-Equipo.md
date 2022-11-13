@@ -87,9 +87,14 @@
 ### Acta 2022-03
 * Asistentes:
     * decide-part-trebujena-1
-
+        * Cavero López, Francisco Javier
+        * García Fernández, Alejandro
     * decide-part-trebujena-2 (nosotros)
-
+        * Borrego Conde, Jaime
+        * Muñoz Pérez, Enrique
     * decide-part-trebujena-3
-* Resumen:
+        * Conde Marrón, Ana
+        * Reyes López, Marta
+* Resumen: Reunión para acordar el orden de finalización de módulos para poder trabajar de forma simultánea y conseguir más eficacia.
 * Acuerdos tomados:
+    * Acuerdo 2022-03-01: Orden de finalización de módulos y actividades de cada módulo pendientes por grupo.
