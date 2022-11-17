@@ -15,5 +15,5 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 
 ## Otros enlaces
 
-* [decide-part-trebujena-2](https://github.com/egc-decide-trebujena/decide/wiki/dedice-part-trebujena-2-registro-de-incidencias)
-* [decide-part-trebujena-3](https://github.com/egc-decide-trebujena/decide/wiki/dedice-part-trebujena-3-registro-de-incidencias)
+* [decide-part-trebujena-2](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-2-registro-de-incidencias)
+* [decide-part-trebujena-3](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-registro-de-incidencias)
