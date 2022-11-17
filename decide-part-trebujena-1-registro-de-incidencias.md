@@ -8,7 +8,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 | ID  |  Descripción   | Módulo |    Grupo solicitantes   | Fecha de creación |      Urgencia     |
 |-----|----------------|--------|-------------------------|-------------------|-------------------|
 |R-XXX| Lorem ipsum... | Nombre | decide-part-trebujena-Y |     dd/MM/yyyy    | Baja\|Media\|Alta |
-|     |                |        |                         |                   |                   |
+|R-001|Petición de añadido de campo género en modelo de usuarios|postproc|decide-part-trebujena-3|09/11/2022|Media|
 |     |                |        |                         |                   |                   |
  
 </div>
