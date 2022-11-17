@@ -4,13 +4,13 @@
 ![Gestión de dependencias](https://user-images.githubusercontent.com/80257800/200405449-900e308e-b916-40ad-902f-402f59bd71db.png)
 
 ## decide-part-trebujena-1
-* [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/dedice-part-trebujena-1-registro-de-incidencias)
+* [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-1-registro-de-incidencias)
 
 ## decide-part-trebujena-2
-* [Documento de Proyecto](https://github.com/egc-decide-trebujena/decide/wiki/dedice-part-trebujena-2-Documento-de-Proyecto)
+* [Documento de Proyecto](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-2-Documento-de-Proyecto)
 * [Diario de Equipo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-2-Diario-del-Equipo)
-* [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/dedice-part-trebujena-2-registro-de-incidencias)
+* [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-2-registro-de-incidencias)
 
 ## decide-part-trebujena-3
-* [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/dedice-part-trebujena-3-registro-de-incidencias)
+* [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-registro-de-incidencias)
 
