@@ -1,4 +1,4 @@
-# Registro de incidencias (decide-part-trebujena-1)
+# Registro de Incidencias (decide-part-trebujena-1)
 En este registro se añadirán todas las incidencias generadas por el resto de grupos y que tengan que ser gestionadas por el grupo decide-part-trebujena-1.
 
 ## Registro
