@@ -101,7 +101,7 @@
 
     * Acuerdo 2022-02-06: Definición de hecho. Para finalizar una tarea, debe comprobarse con pruebas y mediante una política de *pair review*. Si el revisor considera necesaria una refactorización, debe reiniciarse el proceso de revisión.
 
-### Acta 2022-04
+### Acta 2022-05
 * Asistentes:
     * Borrego Conde, Jaime
     * Campos Gil, Antonio
@@ -111,4 +111,6 @@
     * Sánchez Mayorga, Alejandro
 * Resumen: Reunión para acordar el diseño y el flujo de navegación de Decide.
 * Acuerdos tomados:
-    * Acuerdo 2022-04-01: .
+    * Acuerdo 2022-05-01: Decisiones de diseño para el módulo censo.
+    * Acuerdo 2022-05-02: Subdivisión de las tareas de diseño en varias issues, con el formato feature-xxx/diseño-módulo-plantilla.
+
