@@ -101,6 +101,25 @@
 
     * Acuerdo 2022-02-06: Definición de hecho. Para finalizar una tarea, debe comprobarse con pruebas y mediante una política de *pair review*. Si el revisor considera necesaria una refactorización, debe reiniciarse el proceso de revisión.
 
+### Acta 2022-04
+* Asistentes:
+    * Borrego Conde, Jaime
+    * Campos Gil, Antonio
+    * Martínez Fernández, Gonzalo
+    * Moscoso Bernal, Jaime
+    * Muñoz Pérez, Enrique
+    * Sánchez Mayorga, Alejandro
+* Resumen: Reunión para acordar el diseño y el flujo de navegación de Decide.
+* Acuerdos tomados:
+    * Acuerdo 2022-04-01: Añadir {% load i8... %} y <!-- TRADUCCION --> en cada bloque de texto.
+    * Acuerdo 2022-04-02: Cuando se acepte una PR a una rama de módulo, borrar todas las ramas que formaron parte de la PR.
+    * Acuerdo 2022-04-03: Subir a diseño las páginas base, PR a traducción y luego ellos lo suben a develop. 
+        * Luego traemos de develop a diseño y continuamos.
+    * Acuerdo 2022-04-04: Integración continua:
+        * Gonzalo se encarga de redactar un GitHub Actions: Creará 2 ramas, una para probar y otra para subir a develop.
+
+
+
 ### Acta 2022-05
 * Asistentes:
     * Borrego Conde, Jaime
