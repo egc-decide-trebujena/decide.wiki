@@ -98,3 +98,17 @@
 * Resumen: Reunión para acordar el orden de finalización de módulos para poder trabajar de forma simultánea y conseguir más eficacia.
 * Acuerdos tomados:
     * Acuerdo 2022-03-01: Orden de finalización de módulos y actividades de cada módulo pendientes por grupo.
+
+    * Acuerdo 2022-02-06: Definición de hecho. Para finalizar una tarea, debe comprobarse con pruebas y mediante una política de *pair review*. Si el revisor considera necesaria una refactorización, debe reiniciarse el proceso de revisión.
+
+### Acta 2022-04
+* Asistentes:
+    * Borrego Conde, Jaime
+    * Campos Gil, Antonio
+    * Martínez Fernández, Gonzalo
+    * Moscoso Bernal, Jaime
+    * Muñoz Pérez, Enrique
+    * Sánchez Mayorga, Alejandro
+* Resumen: Reunión para acordar el diseño y el flujo de navegación de Decide.
+* Acuerdos tomados:
+    * Acuerdo 2022-04-01: .
