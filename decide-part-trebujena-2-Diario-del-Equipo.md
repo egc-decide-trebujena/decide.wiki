@@ -113,5 +113,5 @@
 * Acuerdos tomados:
     * Acuerdo 2022-05-01: Decisiones de diseño para el módulo censo.
     * Acuerdo 2022-05-02: Subdivisión de las tareas de diseño en varias issues, con el formato feature-xxx/diseño-módulo-plantilla.
-    * Acuerdo 2022-05-03: Una plantilla se dará por válida si cumple con el [documento de Usabilidad y Accesibilidad](https://drive.google.com/file/d/1VhIPcV-sMJu9b40vu0RafGfzRlSgnR30/view?usp=sharing) definido.
+    * Acuerdo 2022-05-03: Una plantilla se dará por válida si cumple con el [documento de Usabilidad y Accesibilidad](https://drive.google.com/file/d/1B7i5IYsqYVSuLWeZT-kHjvY8evpjlMag/view?usp=sharing) definido.
 
