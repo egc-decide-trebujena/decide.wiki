@@ -103,13 +103,18 @@
 
 ### Acta 2022-04
 * Asistentes:
-    * Borrego Conde, Jaime
-    * Campos Gil, Antonio
-    * Martínez Fernández, Gonzalo
-    * Moscoso Bernal, Jaime
-    * Muñoz Pérez, Enrique
-    * Sánchez Mayorga, Alejandro
-* Resumen: Reunión para acordar el diseño y el flujo de navegación de Decide.
+    * decide-part-trebujena-1
+        * Botello Romero, Francisco
+        * Cavero López, Francisco Javier
+        * García Fernández, Alejandro
+    * decide-part-trebujena-2 (nosotros)
+        * Campos Gil, Antonio
+        * Martínez Fernández, Gonzalo
+    * decide-part-trebujena-3
+        * Espinosa Rodríguez, Mario
+        * Padilla Tabuenca, Manuel
+        * Terroba Orozco, Javier
+* Resumen: Reunión para acordar la metodología de integración continua para el proyecto.
 * Acuerdos tomados:
     * Acuerdo 2022-04-01: Añadir {% load i8... %} y <!-- TRADUCCION --> en cada bloque de texto.
     * Acuerdo 2022-04-02: Cuando se acepte una PR a una rama de módulo, borrar todas las ramas que formaron parte de la PR.
