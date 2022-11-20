@@ -51,3 +51,43 @@
 **Acuerdos tomados:**
 
 * **Acuerdo 2022-01-01:** Acta fundacional
+
+### ACTA 2022-02
+
+<div align="center">
+
+|   ID  |  Fecha de la reunión   | Hora de comienzo |    Hora de finalización   |  Tipo  |
+|-------|------------------------|------------------|---------------------------|--------|
+|2022-01|       16/10/2022       |      10:30       |            12:00          | Online |
+
+</div>
+
+**Asistentes:**
+
+* Borrego Conde, Jaime
+* Botello Romero, Francisco
+* Cambrón Tocados, Vicente
+* Campos Gil, Antonio
+* Cavero López, Francisco Javier
+* Conde Marrón, Ana
+* Dominguez Garoz, Irene Xiang
+* Espinosa Rodríguez, Mario
+* García Fernández, Alejandro
+* García Marín, José Luis
+* Martínez Fernández, Gonzalo
+* Moscoso Bernal, Jaime
+* Muñoz Pérez, Enrique
+* Ortiz Gutiérrez, José Carlos
+* Padilla Tabuenca, Manuel
+* Reyes López, Marta
+* Sánchez Mayorga, Alejandro
+* Terroba Orozco, Javier
+
+**Acuerdos tomados:**
+
+* **Acuerdo 2022-02-01:** Estrategia de ramas
+* **Acuerdo 2022-02-02:** Estándares de código
+* **Acuerdo 2022-02-03:** Política de nombrado y etiquetado de issues
+* **Acuerdo 2022-02-04:** Política de versionado
+* **Acuerdo 2022-02-05:** Política de commits
+* **Acuerdo 2022-02-06:** Definiciones de hecho
