@@ -81,12 +81,12 @@
   * [Sánchez Mayorga, Alejandro](https://github.com/alexsm01)
 
 * **decide-part-trebujena-3:**
-  * Conde Marrón, Ana
-  * Espinosa Rodríguez, Mario
-  * Ortiz Gutiérrez, José Carlos
-  * Padilla Tabuenca, Manuel
-  * Reyes López, Marta
-  * Terroba Orozco, Javier
+  * [Conde Marrón, Ana](https://github.com/anac29)
+  * [Espinosa Rodríguez, Mario](https://github.com/Marioespiro)
+  * [Ortiz Gutiérrez, José Carlos](https://github.com/josecaog26)
+  * [Padilla Tabuenca, Manuel](https://github.com/mpadillatabuenca)
+  * [Reyes López, Marta](https://github.com/martirl11)
+  * [Terroba Orozco, Javier](https://github.com/javi-11)
 
 
 **Acuerdos tomados:**
