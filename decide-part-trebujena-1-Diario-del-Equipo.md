@@ -14,15 +14,9 @@
 
 ## Resumen de total de reuniones empleadas en el equipo
 
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
-
 <div align="center">
 
-| Total de reuniones | Total de reuniones presenciales | Total de reuniones virtuales | Total de tiempo empleado en reuniones virtuales | Total de tiempo empleado en reuniones virtuales |
+| Total de reuniones (TR) | Total de reuniones presenciales (TRP) | Total de reuniones virtuales (TRV) | Total de tiempo empleado en reuniones virtuales (TTRP) | Total de tiempo empleado en reuniones virtuales (TTRV) |
 |-------|---------|---------|---------|---------------------------|
 |   5   |    0    |    5    |    0    |    6 horas y 04 minutos   |
 
