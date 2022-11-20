@@ -65,7 +65,7 @@
 **Asistentes:**
 
 * decide-part-trebujena-1
- * Botello Romero, Francisco
+** Botello Romero, Francisco
  * Cambrón Tocados, Vicente
  * Cavero López, Francisco Javier
  * Dominguez Garoz, Irene Xiang
