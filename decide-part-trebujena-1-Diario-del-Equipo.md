@@ -119,8 +119,8 @@
   * [Reyes López, Marta](https://github.com/martirl11)
 
 **Acuerdos tomados:**
-  * Acuerdo 2022-03-01: Gestión de dependencias.
-  * Acuerdo 2022-03-02: Gestión de incidencias.
+  * **Acuerdo 2022-03-01:** Gestión de dependencias.
+  * **Acuerdo 2022-03-02:** Gestión de incidencias.
 
 
 ### Acta 2022-04
@@ -150,9 +150,8 @@
   * [Terroba Orozco, Javier](https://github.com/javi-11)
 
 **Acuerdos tomados:**
-  * Acuerdo 2022-04-01: Añadir {% load i18n %} y \<!-- TRADUCCION --> en cada bloque de texto.
-  * Acuerdo 2022-04-02: Cuando se acepte una PR a una rama de módulo, borrar todas las ramas que formaron parte de la PR.
-  * Acuerdo 2022-04-03: Subir a diseño las páginas base, PR a traducción y luego ellos lo suben a develop. 
-    * Luego traemos de develop a diseño y continuamos.
-  * Acuerdo 2022-04-04: Integración continua:
-    * Gonzalo se encarga de redactar un GitHub Actions: Creará 2 ramas, una para probar y otra para subir a develop.
+  * **Acuerdo 2022-04-01:** Añadir {% load i18n %} en cada archivo .html y \<!-- TRADUCCION --> en cada bloque de texto de esos archivos.
+  * **Acuerdo 2022-04-02:** Borrar ramas tras fusión de las mismas.
+  * **Acuerdo 2022-04-03:** Metodología de aplicación del diseño a todos los módulos (decide-part-trebujena-2 se encarga del diseño).
+  * **Acuerdo 2022-04-04:** Integración continua usando GitHub Actions.
+
