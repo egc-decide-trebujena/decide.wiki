@@ -64,24 +64,28 @@
 
 **Asistentes:**
 
+* decide-part-trebujena-1
+* * Botello Romero, Francisco
+* * Cambrón Tocados, Vicente
+* * Cavero López, Francisco Javier
+* * Dominguez Garoz, Irene Xiang
+* * García Fernández, Alejandro
+* * García Marín, José Luis
+
 * Borrego Conde, Jaime
-* Botello Romero, Francisco
-* Cambrón Tocados, Vicente
 * Campos Gil, Antonio
-* Cavero López, Francisco Javier
-* Conde Marrón, Ana
-* Dominguez Garoz, Irene Xiang
-* Espinosa Rodríguez, Mario
-* García Fernández, Alejandro
-* García Marín, José Luis
 * Martínez Fernández, Gonzalo
 * Moscoso Bernal, Jaime
 * Muñoz Pérez, Enrique
+* Sánchez Mayorga, Alejandro
+
+* Conde Marrón, Ana
+* Espinosa Rodríguez, Mario
 * Ortiz Gutiérrez, José Carlos
 * Padilla Tabuenca, Manuel
 * Reyes López, Marta
-* Sánchez Mayorga, Alejandro
 * Terroba Orozco, Javier
+
 
 **Acuerdos tomados:**
 
