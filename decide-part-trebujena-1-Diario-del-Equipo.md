@@ -22,6 +22,7 @@
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2022-01
+
 <div align="center">
 
 |   ID  |  Fecha de la reunión   | Hora de comienzo |    Hora de finalización   |  Tipo  |
@@ -29,6 +30,7 @@
 |2022-01|       16/10/2022       |      10:30       |            12:00          | Online |
 
 </div>
+
 **Asistentes:**
 
 * Botello Romero, Francisco
