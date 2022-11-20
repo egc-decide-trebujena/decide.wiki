@@ -22,7 +22,7 @@
 | -- | :--: | :--: | :--: | :--: | :--: | -- |
 | [Borrego Conde, Jaime](https://github.com/JaimeBorregoConde) | HH | CC | LoC | TT | II | Descripción breve |
 | [Campos Gil, Antonio](https://github.com/AntoCampos12) | HH | CC | LoC | TT | II | Descripción breve |
-| [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2) | HH | CC | LoC | TT | II | Descripción breve |
+| [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2) | HH | CC | LoC | 3 | II | Descripción breve |
 | [Moscoso Bernal, Jaime](https://github.com/jaimemosber) | HH | CC | LoC | TT | II | Descripción breve |
 | [Muñoz Pérez, Enrique](https://github.com/enrmp) | HH | CC | LoC | TT | II | Descripción breve |
 | [Sánchez Mayorga, Alejandro](https://github.com/alexsm01) | HH | CC | LoC | TT | II | Descripción breve |
