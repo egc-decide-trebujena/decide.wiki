@@ -46,6 +46,7 @@
 
 * **Acuerdo 2022-01-01:** Acta fundacional
 
+
 ### ACTA 2022-02
 
 <div align="center">
@@ -90,7 +91,8 @@
 * **Acuerdo 2022-02-03:** Política de nombrado y etiquetado de issues
 * **Acuerdo 2022-02-04:** Política de versionado
 * **Acuerdo 2022-02-05:** Política de commits
-* **Acuerdo 2022-02-06:** Definiciones de hecho
+* **Acuerdo 2022-02-06:** Definición de hecho
+
 
 ### Acta 2022-03
 
@@ -115,9 +117,11 @@
 * **decide-part-trebujena-3:**
   * [Conde Marrón, Ana](https://github.com/anac29)
   * [Reyes López, Marta](https://github.com/martirl11)
+
 **Acuerdos tomados:**
-  * Acuerdo 2022-03-01: Orden de finalización de módulos y actividades de cada módulo pendientes por grupo.
-  * Acuerdo 2022-02-06: Definición de hecho. Para finalizar una tarea, debe comprobarse con pruebas y mediante una política de *pair review*. Si el revisor considera necesaria una refactorización, debe reiniciarse el proceso de revisión.
+  * Acuerdo 2022-03-01: Gestión de dependencias.
+  * Acuerdo 2022-03-02: Gestión de incidencias.
+
 
 ### Acta 2022-04
 
@@ -146,7 +150,7 @@
   * [Terroba Orozco, Javier](https://github.com/javi-11)
 
 **Acuerdos tomados:**
-  * Acuerdo 2022-04-01: Añadir {% load i8... %} y <!-- TRADUCCION --> en cada bloque de texto.
+  * Acuerdo 2022-04-01: Añadir {% load i18n %} y \<!-- TRADUCCION --> en cada bloque de texto.
   * Acuerdo 2022-04-02: Cuando se acepte una PR a una rama de módulo, borrar todas las ramas que formaron parte de la PR.
   * Acuerdo 2022-04-03: Subir a diseño las páginas base, PR a traducción y luego ellos lo suben a develop. 
     * Luego traemos de develop a diseño y continuamos.
