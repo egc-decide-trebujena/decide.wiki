@@ -1,7 +1,7 @@
 # decide-part-trebujena-1
 * Grupo 3
 * Curso escolar: 2022/2023
-* Asignatura: Evolución y gestión de la configuración
+* Asignatura: Evolución y Gestión de la Configuración
 
 ## Miembros del equipo
 
@@ -19,6 +19,14 @@
 * Total de reuniones virtuales: TRV
 * Total de tiempo empleado en reuniones presenciales: TTRP
 * Total de tiempo empleado en reuniones virtuales: TTRP
+
+<div align="center">
+
+| Total de reuniones | Total de reuniones presenciales | Total de reuniones virtuales | Total de tiempo empleado en reuniones virtuales | Total de tiempo empleado en reuniones virtuales |
+|-------|---------|---------|---------|---------------------------|
+|   5   |    0    |    5    |    0    |    6 horas y 19 minutos   |
+
+</div>
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2022-01
