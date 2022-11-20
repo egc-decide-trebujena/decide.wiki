@@ -1,16 +1,16 @@
-# decide-part-trebujena-2
+# decide-part-trebujena-1
 * Grupo 3
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del equipo
 
-* [Borrego Conde, Jaime](https://github.com/JaimeBorregoConde)
-* [Campos Gil, Antonio](https://github.com/AntoCampos12)
-* [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2)
-* [Moscoso Bernal, Jaime](https://github.com/jaimemosber)
-* [Muñoz Pérez, Enrique](https://github.com/enrmp)
-* [Sánchez Mayorga, Alejandro](https://github.com/alexsm01)
+* [Botello Romero, Francisco](https://github.com/JaimeBorregoConde)
+* [Cambrón Tocados, Vicente](https://github.com/vicato2000)
+* [Cavero López, Francisco Javier](https://github.com/javiercavlop)
+* [Dominguez Garoz, Irene Xiang](https://github.com/gonmarfer2)
+* [García Fernández, Alejandro](https://github.com/jaimemosber)
+* [García Marín, José Luis](https://github.com/josgarmar31)
 
 ## Resumen de total de reuniones empleadas en el equipo
 
