@@ -41,12 +41,12 @@
 
 **Asistentes:**
 
-* Botello Romero, Francisco
-* Cambrón Tocados, Vicente
-* Cavero López, Francisco Javier
-* Dominguez Garoz, Irene Xiang
-* García Fernández, Alejandro
-* García Marín, José Luis
+* [Botello Romero, Francisco](https://github.com/frabotrom)
+* [Cambrón Tocados, Vicente](https://github.com/vicato2000)
+* [Cavero López, Francisco Javier](https://github.com/javiercavlop)
+* [Dominguez Garoz, Irene Xiang](https://github.com/irenedguez)
+* [García Fernández, Alejandro](https://github.com/Alex-GF)
+* [García Marín, José Luis](https://github.com/josgarmar31)
 
 **Acuerdos tomados:**
 
@@ -65,12 +65,12 @@
 **Asistentes:**
 
 * **decide-part-trebujena-1:**
-  * Botello Romero, Francisco
-  * Cambrón Tocados, Vicente
-  * Cavero López, Francisco Javier
-  * Dominguez Garoz, Irene Xiang
-  * García Fernández, Alejandro
-  * García Marín, José Luis
+  * [Botello Romero, Francisco](https://github.com/frabotrom)
+  * [Cambrón Tocados, Vicente](https://github.com/vicato2000)
+  * [Cavero López, Francisco Javier](https://github.com/javiercavlop)
+  * [Dominguez Garoz, Irene Xiang](https://github.com/irenedguez)
+  * [García Fernández, Alejandro](https://github.com/Alex-GF)
+  * [García Marín, José Luis](https://github.com/josgarmar31)
 
 * **decide-part-trebujena-2:**
   * Borrego Conde, Jaime
