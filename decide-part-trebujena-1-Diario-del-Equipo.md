@@ -65,12 +65,12 @@
 **Asistentes:**
 
 * decide-part-trebujena-1
-** Botello Romero, Francisco
- * Cambrón Tocados, Vicente
- * Cavero López, Francisco Javier
- * Dominguez Garoz, Irene Xiang
- * García Fernández, Alejandro
- * García Marín, José Luis
+* * Botello Romero, Francisco
+  * Cambrón Tocados, Vicente
+  * Cavero López, Francisco Javier
+  * Dominguez Garoz, Irene Xiang
+  * García Fernández, Alejandro
+  * García Marín, José Luis
 
 * Borrego Conde, Jaime
 * Campos Gil, Antonio
