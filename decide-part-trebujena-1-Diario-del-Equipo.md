@@ -93,6 +93,15 @@
 * **Acuerdo 2022-02-06:** Definiciones de hecho
 
 ### Acta 2022-03
+
+<div align="center">
+
+|   ID  |  Fecha de la reunión   | Hora de comienzo |    Hora de finalización   |  Tipo  |
+|-------|------------------------|------------------|---------------------------|--------|
+|2022-03|       07/10/2022       |      20:15       |            21:00          | Online |
+
+</div>
+
 **Asistentes:**
 
 * **decide-part-trebujena-1:**
@@ -111,6 +120,14 @@
   * Acuerdo 2022-02-06: Definición de hecho. Para finalizar una tarea, debe comprobarse con pruebas y mediante una política de *pair review*. Si el revisor considera necesaria una refactorización, debe reiniciarse el proceso de revisión.
 
 ### Acta 2022-04
+
+<div align="center">
+
+|   ID  |  Fecha de la reunión   | Hora de comienzo |    Hora de finalización   |  Tipo  |
+|-------|------------------------|------------------|---------------------------|--------|
+|2022-04|       17/11/2022       |      20:30       |            21:15          | Online |
+
+</div>
 
 **Asistentes:**
 
