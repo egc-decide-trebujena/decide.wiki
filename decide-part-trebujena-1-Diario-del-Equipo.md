@@ -91,3 +91,47 @@
 * **Acuerdo 2022-02-04:** Política de versionado
 * **Acuerdo 2022-02-05:** Política de commits
 * **Acuerdo 2022-02-06:** Definiciones de hecho
+
+### Acta 2022-03
+**Asistentes:**
+
+* **decide-part-trebujena-1:**
+  * [Cavero López, Francisco Javier](https://github.com/javiercavlop)
+  * [García Fernández, Alejandro](https://github.com/Alex-GF)
+
+* **decide-part-trebujena-2:**
+  * [Borrego Conde, Jaime](https://github.com/JaimeBorregoConde)
+  * [Muñoz Pérez, Enrique](https://github.com/enrmp)
+
+* **decide-part-trebujena-3:**
+  * [Conde Marrón, Ana](https://github.com/anac29)
+  * [Reyes López, Marta](https://github.com/martirl11)
+**Acuerdos tomados:**
+  * Acuerdo 2022-03-01: Orden de finalización de módulos y actividades de cada módulo pendientes por grupo.
+  * Acuerdo 2022-02-06: Definición de hecho. Para finalizar una tarea, debe comprobarse con pruebas y mediante una política de *pair review*. Si el revisor considera necesaria una refactorización, debe reiniciarse el proceso de revisión.
+
+### Acta 2022-04
+
+**Asistentes:**
+
+* **decide-part-trebujena-1:**
+  * [Botello Romero, Francisco](https://github.com/frabotrom)
+  * [Cavero López, Francisco Javier](https://github.com/javiercavlop)
+  * [García Fernández, Alejandro](https://github.com/Alex-GF)
+
+* **decide-part-trebujena-2:**
+  * [Campos Gil, Antonio](https://github.com/AntoCampos12)
+  * [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2)
+
+* **decide-part-trebujena-3:**
+  * [Espinosa Rodríguez, Mario](https://github.com/Marioespiro)
+  * [Padilla Tabuenca, Manuel](https://github.com/mpadillatabuenca)
+  * [Terroba Orozco, Javier](https://github.com/javi-11)
+
+**Acuerdos tomados:**
+  * Acuerdo 2022-04-01: Añadir {% load i8... %} y <!-- TRADUCCION --> en cada bloque de texto.
+  * Acuerdo 2022-04-02: Cuando se acepte una PR a una rama de módulo, borrar todas las ramas que formaron parte de la PR.
+  * Acuerdo 2022-04-03: Subir a diseño las páginas base, PR a traducción y luego ellos lo suben a develop. 
+    * Luego traemos de develop a diseño y continuamos.
+  * Acuerdo 2022-04-04: Integración continua:
+    * Gonzalo se encarga de redactar un GitHub Actions: Creará 2 ramas, una para probar y otra para subir a develop.
