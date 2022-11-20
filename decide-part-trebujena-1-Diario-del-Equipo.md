@@ -21,3 +21,20 @@
 * Total de tiempo empleado en reuniones virtuales: TTRP
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+### ACTA 2022-01
+Fecha reunión: 16/10/2022
+Hora comienzo: 10:30
+Hora finalización: 12:00
+Tipo: Online
+Asistentes:
+
+* Botello Romero, Francisco
+* Cambrón Tocados, Vicente
+* Cavero López, Francisco Javier
+* Dominguez Garoz, Irene Xiang
+* García Fernández, Alejandro
+* García Marín, José Luis
+
+Acuerdos tomados:
+
+* Acuerdo 2022-01-01: Acta fundacional
