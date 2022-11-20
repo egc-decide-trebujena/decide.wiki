@@ -44,7 +44,7 @@
 
 **Acuerdos tomados:**
 
-* **Acuerdo 2022-01-01:** Acta fundacional
+* **Acuerdo 2022-01-01:** Acta fundacional.
 
 
 ### ACTA 2022-02
@@ -86,12 +86,12 @@
 
 **Acuerdos tomados:**
 
-* **Acuerdo 2022-02-01:** Estrategia de ramas
-* **Acuerdo 2022-02-02:** Estándares de código
-* **Acuerdo 2022-02-03:** Política de nombrado y etiquetado de issues
-* **Acuerdo 2022-02-04:** Política de versionado
-* **Acuerdo 2022-02-05:** Política de commits
-* **Acuerdo 2022-02-06:** Definición de hecho
+* **Acuerdo 2022-02-01:** Estrategia de ramas.
+* **Acuerdo 2022-02-02:** Estándares de código.
+* **Acuerdo 2022-02-03:** Política de nombrado y etiquetado de issues.
+* **Acuerdo 2022-02-04:** Política de versionado.
+* **Acuerdo 2022-02-05:** Política de commits.
+* **Acuerdo 2022-02-06:** Definición de hecho.
 
 
 ### Acta 2022-03
@@ -154,4 +154,28 @@
   * **Acuerdo 2022-04-02:** Borrar ramas tras fusión de las mismas.
   * **Acuerdo 2022-04-03:** Metodología de aplicación del diseño a todos los módulos (decide-part-trebujena-2 se encarga del diseño).
   * **Acuerdo 2022-04-04:** Integración continua usando GitHub Actions.
+
+
+### ACTA 2022-05
+
+<div align="center">
+
+|   ID  |  Fecha de la reunión   | Hora de comienzo |    Hora de finalización   |  Tipo  |
+|-------|------------------------|------------------|---------------------------|--------|
+|2022-05|       20/11/2022       |      11:00       |            12:00          | Online |
+
+</div>
+
+**Asistentes:**
+
+* [Botello Romero, Francisco](https://github.com/frabotrom)
+* [Cambrón Tocados, Vicente](https://github.com/vicato2000)
+* [Cavero López, Francisco Javier](https://github.com/javiercavlop)
+* [Dominguez Garoz, Irene Xiang](https://github.com/irenedguez)
+* [García Marín, José Luis](https://github.com/josgarmar31)
+
+**Acuerdos tomados:**
+
+* **Acuerdo 2022-05-01:** Finalización módulo autenticación.
+* **Acuerdo 2022-05-02:** Ajuste de vistas conforme a estándar de traducción.
 
