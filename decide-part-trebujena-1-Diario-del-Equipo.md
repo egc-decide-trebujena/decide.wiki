@@ -24,7 +24,7 @@
 
 | Total de reuniones | Total de reuniones presenciales | Total de reuniones virtuales | Total de tiempo empleado en reuniones virtuales | Total de tiempo empleado en reuniones virtuales |
 |-------|---------|---------|---------|---------------------------|
-|   5   |    0    |    5    |    0    |    06 horas y 04 minutos   |
+|   5   |    0    |    5    |    0    |    6 horas y 04 minutos   |
 
 </div>
 
