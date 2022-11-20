@@ -29,7 +29,7 @@
 |2022-01|       16/10/2022       |      10:30       |            12:00          | Online |
 
 </div>
-Asistentes:
+**Asistentes:**
 
 * Botello Romero, Francisco
 * Cambrón Tocados, Vicente
@@ -38,6 +38,6 @@ Asistentes:
 * García Fernández, Alejandro
 * García Marín, José Luis
 
-Acuerdos tomados:
+**Acuerdos tomados:**
 
 * Acuerdo 2022-01-01: Acta fundacional
