@@ -5,11 +5,11 @@
 
 ## Miembros del equipo
 
-* [Botello Romero, Francisco](https://github.com/JaimeBorregoConde)
+* [Botello Romero, Francisco](https://github.com/frabotrom)
 * [Cambrón Tocados, Vicente](https://github.com/vicato2000)
 * [Cavero López, Francisco Javier](https://github.com/javiercavlop)
-* [Dominguez Garoz, Irene Xiang](https://github.com/gonmarfer2)
-* [García Fernández, Alejandro](https://github.com/jaimemosber)
+* [Dominguez Garoz, Irene Xiang](https://github.com/irenedguez)
+* [García Fernández, Alejandro](https://github.com/Alex-GF)
 * [García Marín, José Luis](https://github.com/josgarmar31)
 
 ## Resumen de total de reuniones empleadas en el equipo
