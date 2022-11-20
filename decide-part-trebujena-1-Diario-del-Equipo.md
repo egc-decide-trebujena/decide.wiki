@@ -73,12 +73,12 @@
   * [García Marín, José Luis](https://github.com/josgarmar31)
 
 * **decide-part-trebujena-2:**
-  * Borrego Conde, Jaime
-  * Campos Gil, Antonio
-  * Martínez Fernández, Gonzalo
-  * Moscoso Bernal, Jaime
-  * Muñoz Pérez, Enrique
-  * Sánchez Mayorga, Alejandro
+  * [Borrego Conde, Jaime](https://github.com/JaimeBorregoConde)
+  * [Campos Gil, Antonio](https://github.com/AntoCampos12)
+  * [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2)
+  * [Moscoso Bernal, Jaime](https://github.com/jaimemosber)
+  * [Muñoz Pérez, Enrique](https://github.com/enrmp)
+  * [Sánchez Mayorga, Alejandro](https://github.com/alexsm01)
 
 * **decide-part-trebujena-3:**
   * Conde Marrón, Ana
