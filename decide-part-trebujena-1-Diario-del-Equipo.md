@@ -42,4 +42,4 @@
 
 **Acuerdos tomados:**
 
-* Acuerdo 2022-01-01: Acta fundacional
+* **Acuerdo 2022-01-01:** Acta fundacional
