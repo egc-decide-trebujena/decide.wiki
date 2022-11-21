@@ -7,7 +7,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 
 | ID  |  Descripción   | Módulo |    Grupo solicitantes   | Fecha de creación |      Urgencia     |             Estado            |
 |-----|----------------|--------|-------------------------|-------------------|-------------------|-------------------------------|
-|R-XXX| Lorem ipsum... | Nombre | decide-part-trebujena-Y |     dd/MM/yyyy    | Baja\|Media\|Alta | Abierto\|En Desarrollo\|Cerrado|
+|R-XXX| Lorem ipsum... | Nombre | decide-part-trebujena-Y |     dd/MM/yyyy    | Baja\|Media\|Alta |Abierto\|En Desarrollo\|Cerrado|
 |R-001|Petición de añadido de campo género en modelo de usuarios|postproc|decide-part-trebujena-3|09/11/2022|Media| Terminado |
 |R-002|Bloqueo de pantalla de inicio sin el inicio de sesión | diseño | decide-part-trebujena-2 | 20/11/2022 | Alta | Abierto |
  
