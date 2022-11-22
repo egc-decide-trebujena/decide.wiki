@@ -19,4 +19,5 @@
 
 ### decide-part-trebujena-3
 * [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-registro-de-incidencias)
+* [Diario de grupo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-diario-de-grupo)
 
