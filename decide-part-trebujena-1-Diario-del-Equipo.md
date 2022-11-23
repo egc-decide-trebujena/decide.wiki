@@ -18,7 +18,7 @@
 
 | Total de reuniones (TR) | Total de reuniones presenciales (TRP) | Total de reuniones virtuales (TRV) | Total de tiempo empleado en reuniones virtuales (TTRP) | Total de tiempo empleado en reuniones virtuales (TTRV) |
 |-------|---------|---------|---------|---------------------------|
-|   5   |    0    |    5    |    0    |    6 horas y 04 minutos   |
+|   5   |    0    |    5    |    0    |    8 horas y 34 minutos   |
 
 </div>
 
@@ -178,4 +178,40 @@
 
 * **Acuerdo 2022-05-01:** Finalización módulo autenticación.
 * **Acuerdo 2022-05-02:** Ajuste de vistas conforme a estándar de traducción.
+
+### ACTA 2022-02
+
+<div align="center">
+
+|   ID  |  Fecha de la reunión   | Hora de comienzo |    Hora de finalización   |  Tipo  |
+|-------|------------------------|------------------|---------------------------|--------|
+|2022-06|       23/11/2022       |      20:00       |            22:30          | Online |
+
+</div>
+
+**Asistentes:**
+
+* **decide-part-trebujena-1:**
+  * [Cavero López, Francisco Javier](https://github.com/javiercavlop)
+  * [García Marín, José Luis](https://github.com/josgarmar31)
+
+* **decide-part-trebujena-2:**
+  * [Borrego Conde, Jaime](https://github.com/JaimeBorregoConde)
+  * [Campos Gil, Antonio](https://github.com/AntoCampos12)
+  * [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2)
+  * [Moscoso Bernal, Jaime](https://github.com/jaimemosber)
+  * [Muñoz Pérez, Enrique](https://github.com/enrmp)
+  * [Sánchez Mayorga, Alejandro](https://github.com/alexsm01)
+
+* **decide-part-trebujena-3:**
+  * [Conde Marrón, Ana](https://github.com/anac29)
+  * [Padilla Tabuenca, Manuel](https://github.com/mpadillatabuenca)
+  * [Reyes López, Marta](https://github.com/martirl11)
+  * [Terroba Orozco, Javier](https://github.com/javi-11)
+
+
+**Acuerdos tomados:**
+
+* **Acuerdo 2022-06-01:** Rama milestone y posterior merge a develop y a otros módulos.
+* **Acuerdo 2022-06-02:** Despliegue de contenedor Docker.
 
