@@ -18,7 +18,7 @@
 
 | Total de reuniones (TR) | Total de reuniones presenciales (TRP) | Total de reuniones virtuales (TRV) | Total de tiempo empleado en reuniones virtuales (TTRP) | Total de tiempo empleado en reuniones virtuales (TTRV) |
 |-------|---------|---------|---------|---------------------------|
-|   5   |    0    |    5    |    0    |    8 horas y 34 minutos   |
+|   5   |    0    |    5    |    0    |    9 horas y 34 minutos   |
 
 </div>
 
@@ -185,7 +185,7 @@
 
 |   ID  |  Fecha de la reunión   | Hora de comienzo |    Hora de finalización   |  Tipo  |
 |-------|------------------------|------------------|---------------------------|--------|
-|2022-06|       23/11/2022       |      20:00       |            22:30          | Online |
+|2022-06|       23/11/2022       |      20:00       |            23:30          | Online |
 
 </div>
 
