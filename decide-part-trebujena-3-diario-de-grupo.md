@@ -15,14 +15,14 @@ Diario de Equipo
 
 ## Resumen de total de reuniones empleadas en el equipo
 
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 6
+* Total de reuniones presenciales: 0
+* Total de reuniones virtuales: 6
+* Total de tiempo empleado en reuniones presenciales: 0
+* Total de tiempo empleado en reuniones virtuales: 9h
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
-### Acta 2022-01
+### Acta 2022-01 
 * Asistentes:
     * Todo decide-part-trebujena-1
         * Botello Romero, Francisco
