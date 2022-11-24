@@ -148,6 +148,6 @@ Diario de Equipo
         * Reyes López, Marta
         * Terroba Orozco, Javier
 * Resumen: Se quedó para integrar decide pues cada módulo estaba separado. 
-*Acuerdos tomados:
+* Acuerdos tomados:
  * Acuerdo 2022-06-01: Rama milestone y posterior merge a develop y a otros módulos.
  * Acuerdo 2022-06-02: Despliegue de contenedor Docker.
