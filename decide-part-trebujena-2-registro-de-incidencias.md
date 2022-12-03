@@ -10,6 +10,10 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-XXX| Lorem ipsum... | Nombre | decide-part-trebujena-Y |     dd/MM/yyyy    | Baja\|Media\|Alta |Abierto\|En Desarrollo\|Cerrado|
 |R-001|Implementación del diseño de nuevas votaciones|Post-procesado|decide-part-trebujena-3|23-11-2022|Media|Abierto|                               
 |R-002|Implementación del diseño de la vista de login| Autenticación | decide-part-trebujena-1|03-12-2022| Media |Abierto|
+|R-003|Implementación del diseño de la vista de registro| Autenticación | decide-part-trebujena-1|03-12-2022| Media |Abierto|
+|R-004|Implementación del diseño de la vista de perfil| Autenticación | decide-part-trebujena-1|03-12-2022| Media |Abierto|
+|R-005|Implementación del diseño de la vista de hello| Autenticación | decide-part-trebujena-1|03-12-2022| Media |Abierto|
+
 
 </div>
 
