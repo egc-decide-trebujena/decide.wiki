@@ -13,7 +13,9 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-003|Poner login obligatorio al acceder a las estadísticas|visualización|decide-part-trebujena-3|21/11/2022| Media| En Desarrollo | 
 |R-004|Poner login obligatorio al acceder a la importación/exportación de excel|Censo|decide-part-trebujena-2|22/11/2022| Media| En Desarrollo | 
 |R-005|Traducir las páginas incluidas en la rama 'milestone-2'|Traducción|decide-part-trebujena-2|30/11/2022| Media| En Desarrollo | 
-|R-006|No aparece el formulario de registro|Autenticación|decide-part-trebujena-1|04/12/2022|Alta| Abierta | 
+|R-006|No aparece el formulario de registro|Autenticación|decide-part-trebujena-1|04/12/2022|Alta| En Desarrollo | 
+
+</div>
 
 ## Otros enlaces
 
