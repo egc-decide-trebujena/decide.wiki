@@ -7,13 +7,13 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 
 | ID  |  Descripción   | Módulo |    Grupo solicitantes   | Fecha de creación |      Urgencia     |             Estado            |
 |-----|----------------|--------|-------------------------|-------------------|-------------------|-------------------------------|
-|R-XXX| Lorem ipsum... | Nombre | decide-part-trebujena-Y |     dd/MM/yyyy    | Baja\|Media\|Alta |Abierto\|En Desarrollo\|Cerrado|
+|R-XXX| Lorem ipsum... | Nombre | decide-part-trebujena-Y |     dd/MM/yyyy    | Baja\|Media\|Alta |Abierto\|En Desarrollo\|Cerrado\|Wontfix|
 |R-001|Petición de añadido de campo género en modelo de usuarios|postproc|decide-part-trebujena-3|09/11/2022|Media| Cerrado |
-|R-002|Bloqueo de pantalla de inicio sin el inicio de sesión | diseño | decide-part-trebujena-2 | 20/11/2022 | Alta | Cerrado |
+|R-002|Bloqueo de pantalla de inicio sin el inicio de sesión | diseño | decide-part-trebujena-2 | 20/11/2022 | Alta | En Desarrollo |
 |R-003|Poner login obligatorio al acceder a las estadísticas|visualización|decide-part-trebujena-3|21/11/2022| Media| En Desarrollo | 
 |R-004|Poner login obligatorio al acceder a la importación/exportación de excel|Censo|decide-part-trebujena-2|22/11/2022| Media| En Desarrollo | 
-|R-005|Traducir las páginas incluidas en la rama 'milestone-2'|Traducción|decide-part-trebujena-2|30/11/2022| Media| En Desarrollo | 
-|R-006|No aparece el formulario de registro|Autenticación|decide-part-trebujena-2|04/12/2022|Alta| En Desarrollo | 
+|R-005|Traducir las páginas incluidas en la rama 'milestone-2'|Traducción|decide-part-trebujena-2|30/11/2022| Media| Wontfix | 
+|R-006|No aparece el formulario de registro|Autenticación|decide-part-trebujena-2|04/12/2022|Alta| Cerrado | 
 
 </div>
 
