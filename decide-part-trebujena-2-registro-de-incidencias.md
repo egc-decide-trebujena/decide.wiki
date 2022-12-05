@@ -13,6 +13,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-003|Implementación del diseño de la vista de registro| Autenticación | decide-part-trebujena-1|03-12-2022| Media |En desarrollo|
 |R-004|Implementación del diseño de la vista de perfil| Autenticación | decide-part-trebujena-1|03-12-2022| Media |Abierto|
 |R-005|Implementación del diseño de la vista de hello| Autenticación | decide-part-trebujena-1|03-12-2022| Media |Abierto|
+|R-006|Implementación del diseño de la vista de Dashboard general y de cada votación (en esta las dos últimas gráficas de ser posible deberían ir en la misma fila)| Visualización | decide-part-trebujena-3|05-12-2022| Media |Abierto|
 
 
 </div>
