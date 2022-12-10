@@ -19,6 +19,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-009|Mejorar la validación del registro mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| En Desarrollo | 
 |R-010|Edición de datos de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| En Desarrollo |
 |R-011|Eliminación de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| En Desarrollo |
+|R-012|Arreglar tests excel, con login obligatorio|Autenticación|decide-part-trebujena-2|09/12/2022|Media| En Desarrollo |
 
 </div>
 
