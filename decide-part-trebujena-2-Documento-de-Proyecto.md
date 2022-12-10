@@ -22,7 +22,7 @@
 | -- | :--: | :--: | :--: | :--: | :--: | -- |
 | [Borrego Conde, Jaime](https://github.com/JaimeBorregoConde) | HH | CC | LoC | TT | II | Descripción breve |
 | [Campos Gil, Antonio](https://github.com/AntoCampos12) | HH | CC | LoC | TT | II | Descripción breve |
-| [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2) | HH | CC | LoC | 3 | II | Descripción breve |
+| [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2) | 46 | CC | LoC | 7 | 6 | <ul><li>Grupos en censos (modelo)</li><li>Workflows de GitHub Actions</li><li>Diseño a nivel de proceso</li><li>Diseño de página de inicio, login y registro</li></ul>|
 | [Moscoso Bernal, Jaime](https://github.com/jaimemosber) | HH | CC | LoC | TT | II | Descripción breve |
 | [Muñoz Pérez, Enrique](https://github.com/enrmp) | HH | CC | LoC | TT | II | Descripción breve |
 | [Sánchez Mayorga, Alejandro](https://github.com/alexsm01) | HH | CC | LoC | TT | II | Descripción breve |
@@ -30,7 +30,11 @@
 
 ## Integración con otros equipos
 
-- [decide-art-trebujena-1](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-1): la integración se ha dado principalmente con nuestra aportación en Diseño, pues nos encargamos de reestructurar la interfaz gráfica de su módulo de Autenticación en cuanto a usabilidad y accesibilidad. A su vez, ellos se encargan de traducir nuestras interfaces.
+- [decide-art-trebujena-1](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-1): la integración se ha dado principalmente con nuestra aportación en Diseño, pues nos encargamos de reestructurar la interfaz gráfica de su módulo de Autenticación en cuanto a usabilidad y accesibilidad. A su vez, ellos se encargan de traducir nuestras interfaces. Por tanto, el proceso está bien definido:
+    - Ellos hacen su funcionalidad (si la vista es de sus módulos)
+    - Nosotros la rediseñamos para dejarla "bonita", pero sin entrar mucho en detalle
+    - Ellos la traducen
+    - Nosotros le damos los retoques finales y aseguramos accesibilidad y usabilidad
 - [decide-part-trebujena-3](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-3): la integración con este equipo se da en el rediseño de su interfaz de Visualización para hacerla más accesible y usable.
 
 ## Resumen ejecutivo
