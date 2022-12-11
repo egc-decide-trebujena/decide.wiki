@@ -21,6 +21,8 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-011|Eliminación de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| En Desarrollo |
 |R-012|Arreglar tests excel, con login obligatorio|Autenticación|decide-part-trebujena-2|09/12/2022|Media| En Desarrollo |
 |R-013|Creación de género en el registro|Autenticación|decide-part-trebujena-3|09/12/2022|Media| En Desarrollo |
+|R-014|Edición de género en el perfil de usuario|Autenticación|decide-part-trebujena-3|09/12/2022|Media| En Desarrollo |
+
 
 </div>
 
