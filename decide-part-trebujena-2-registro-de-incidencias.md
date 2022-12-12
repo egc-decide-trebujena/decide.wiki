@@ -15,6 +15,8 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-005|Implementación del diseño de la vista de hello| Autenticación | decide-part-trebujena-1|03-12-2022| Media |Abierto|
 |R-006|Implementación del diseño de la vista de Dashboard general y de cada votación (en esta las dos últimas gráficas de ser posible deberían ir en la misma fila)| Visualización | decide-part-trebujena-3|05-12-2022| Media |Abierto|
 |R-007|Implementación del diseño de la vista de las votaciones borda y dhont| Postprocesado| decide-part-trebujena-3|12-12-2022| Media |Abierto|
+|R-008|Cambiar diseño del nuevo campo de género del formulario de registro| Autenticación | decide-part-trebujena-1|12-12-2022| Media |Abierto|
+|R-009|Cambiar diseño del nuevo campo de género del formulario de edición de usuario| Autenticación | decide-part-trebujena-1|12-12-2022| Media|Abierto|
 
 
 </div>
