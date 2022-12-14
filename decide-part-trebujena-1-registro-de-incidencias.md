@@ -22,7 +22,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-012|Arreglar tests excel, con login obligatorio|Autenticación|decide-part-trebujena-2|09/12/2022|Media| En Desarrollo |
 |R-013|Creación de género en el registro|Autenticación|decide-part-trebujena-3|09/12/2022|Media| Cerrado |
 |R-014|Edición de género en el perfil de usuario|Autenticación|decide-part-trebujena-3|09/12/2022|Media| Cerrado |
-|R-015|Configurar imagen docker para lanzar tests de selenium|decide-part-trebujena-1|14/12/2022|Baja| En desarrollo|
+|R-015|Configurar imagen docker para lanzar tests de selenium|-|decide-part-trebujena-1|14/12/2022|Baja| En desarrollo|
 
 
 </div>
