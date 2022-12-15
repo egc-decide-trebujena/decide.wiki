@@ -15,10 +15,10 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-005|Traducir las páginas incluidas en la rama 'milestone-2'|Traducción|decide-part-trebujena-2|30/11/2022| Media| Wontfix | 
 |R-006|No aparece el formulario de registro|Autenticación|decide-part-trebujena-2|04/12/2022|Alta| Cerrado | 
 |R-007|Despliegue Vagrant|-|decide-part-trebujena|05/12/2022|Media| En Desarrollo | 
-|R-008|No me deja realizar un ciclo completo si uso una social account|Autenticación|decide-part-trebujena-1|05/12/2022|Media| Abierta | 
-|R-009|Mejorar la validación del registro mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| En Desarrollo | 
-|R-010|Edición de datos de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| En Desarrollo |
-|R-011|Eliminación de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| En Desarrollo |
+|R-008|No me deja realizar un ciclo completo si uso una social account|Autenticación|decide-part-trebujena-1|05/12/2022|Media| Cerrado | 
+|R-009|Mejorar la validación del registro mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| Cerrado | 
+|R-010|Edición de datos de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| Cerrado |
+|R-011|Eliminación de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| Cerrado |
 |R-012|Arreglar tests excel, con login obligatorio|Autenticación|decide-part-trebujena-2|09/12/2022|Media| En Desarrollo |
 |R-013|Creación de género en el registro|Autenticación|decide-part-trebujena-3|09/12/2022|Media| Cerrado |
 |R-014|Edición de género en el perfil de usuario|Autenticación|decide-part-trebujena-3|09/12/2022|Media| Cerrado |
