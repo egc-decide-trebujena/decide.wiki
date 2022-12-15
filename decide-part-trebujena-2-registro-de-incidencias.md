@@ -17,6 +17,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-007|Implementación del diseño de la vista de las votaciones borda y dhont| Postprocesado| decide-part-trebujena-3|12-12-2022| Media |Abierto|
 |R-008|Cambiar diseño del nuevo campo de género del formulario de registro| Autenticación | decide-part-trebujena-1|12-12-2022| Media |En desarrollo|
 |R-009|Cambiar diseño del nuevo campo de género del formulario de edición de usuario| Autenticación | decide-part-trebujena-1|12-12-2022| Media|En desarrollo|
+|R-010|Revisar listado de votings y votos de la página principal (no se listan aún existiendo en la DB y cumpliendo las condiciones) | Autenticación | decide-part-trebujena-1 | 15-12-2022 | Media | Abierto
 
 
 </div>
