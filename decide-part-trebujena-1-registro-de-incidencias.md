@@ -25,7 +25,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-015|Configurar imagen docker para lanzar tests de selenium|-|decide-part-trebujena-1|14/12/2022|Baja| Cerrado |
 |R-016|No se puede iniciar sesión con GitHub, Discord...|autenticación|decide-part-trebujena-2|14/12/2022|Alta|Abierta|
 |R-017|Traducir campo género en el registro de usuario|autenticación|decide-part-trebujena-2|17/12/2022|Alta|Abierta|
-|R-018|Traducir formulario de editar perfil|decide-part-trebujena-2|16/12/2022|Alta|Abierta|
+|R-018|Traducir formulario de editar perfil|autenticacion|decide-part-trebujena-2|16/12/2022|Alta|Abierta|
 
 
 </div>
