@@ -47,11 +47,11 @@ El proyecto decide-part-trebujena nace como respuesta a las limitaciones que pos
 * Autenticación: Modulo encargado de la gestión del registro e inicio de sesión de los usuarios y votantes. Para ampliar la seguridad del sistema, se hace uso del criptosistema asimétrico de elGamal para la codificación de las contraseñas y el token de sesión de los consumidores.
 * Censo: Se encarga de la gestión de grupos de personas con autorización a una votación concreta. 
 * Votaciones: Se encarga de la creación y gestión de votaciones, así como sus correspondientes opciones y preguntas.
-*Cabina de Votación: Se encarga de generar una interfaz amigable con los usuarios a la hora de votar, tratando de gestionar el proceso de la manera más sencilla posible.
-*Almacenamiento de Votos: Se encarga de almacenar los votos ya cifrados en la base de datos.
-*Recuento (MixNet): Es el encargado de la parte criptográfica de una votación. 
-*Post-Procesado: Se encarga de traducir los resultados obtenidos tras los recuentos de las votaciones en información coherente y útil.
-*Visualización de Resultados: Se encarga de mostrar la información tras el post-procesado de una manera gráfica y sencilla.
+* Cabina de Votación: Se encarga de generar una interfaz amigable con los usuarios a la hora de votar, tratando de gestionar el proceso de la manera más sencilla posible.
+* Almacenamiento de Votos: Se encarga de almacenar los votos ya cifrados en la base de datos.
+* Recuento (MixNet): Es el encargado de la parte criptográfica de una votación. 
+* Post-Procesado: Se encarga de traducir los resultados obtenidos tras los recuentos de las votaciones en información coherente y útil.
+* Visualización de Resultados: Se encarga de mostrar la información tras el post-procesado de una manera gráfica y sencilla.
 
 
 ## Visión global del proceso de desarrollo
