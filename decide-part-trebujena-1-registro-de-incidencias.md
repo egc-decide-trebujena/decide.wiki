@@ -11,7 +11,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-001|Petición de añadido de campo género en modelo de usuarios|postproc|decide-part-trebujena-3|09/11/2022|Media| Cerrado |
 |R-002|Bloqueo de pantalla de inicio sin el inicio de sesión | diseño | decide-part-trebujena-2 | 20/11/2022 | Alta | Cerrado |
 |R-003|Poner login obligatorio al acceder a las estadísticas|visualización|decide-part-trebujena-3|21/11/2022| Media| En Desarrollo | 
-|R-004|Poner login obligatorio al acceder a la importación/exportación de excel|Censo|decide-part-trebujena-2|22/11/2022| Media| En Desarrollo | 
+|R-004|Poner login obligatorio al acceder a la importación/exportación de excel|Censo|decide-part-trebujena-2|22/11/2022| Media| Cerrado | 
 |R-005|Traducir las páginas incluidas en la rama 'milestone-2'|Traducción|decide-part-trebujena-2|30/11/2022| Media| Wontfix | 
 |R-006|No aparece el formulario de registro|Autenticación|decide-part-trebujena-2|04/12/2022|Alta| Cerrado | 
 |R-007|Despliegue Vagrant|-|decide-part-trebujena|05/12/2022|Media| En Desarrollo | 
@@ -19,7 +19,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-009|Mejorar la validación del registro mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| Cerrado | 
 |R-010|Edición de datos de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| Cerrado |
 |R-011|Eliminación de usuario mediante la api|Autenticación|decide-part-trebujena-1|08/12/2022|Media| Cerrado |
-|R-012|Arreglar tests excel, con login obligatorio|Autenticación|decide-part-trebujena-2|09/12/2022|Media| En Desarrollo |
+|R-012|Arreglar tests excel, con login obligatorio|Autenticación|decide-part-trebujena-2|09/12/2022|Media| Cerrado |
 |R-013|Creación de género en el registro|Autenticación|decide-part-trebujena-3|09/12/2022|Media| Cerrado |
 |R-014|Edición de género en el perfil de usuario|Autenticación|decide-part-trebujena-3|09/12/2022|Media| Cerrado |
 |R-015|Configurar imagen docker para lanzar tests de selenium|-|decide-part-trebujena-1|14/12/2022|Baja| Cerrado |
