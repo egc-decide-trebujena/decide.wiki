@@ -116,7 +116,7 @@ Habrá que informar al subgrupo que se encarga de diseño pues cualquier cambio 
 6. Por último una vez completada la tarea se pasa a la columna de Done.
 
 ## Entorno de desarrollo
-respecto al entorno de desarrollo, se ha dado cierta libertad individual de cara a cuál o qué versión usar. La mayoría del grupo ha decidido utilizar VS Code, ya sea instalado a través de apt (Marta, Javier, Manuel y Carlos) o a través del Arch User Repository (Mario). Ana ha preferido utilizar PyCharm y esto no ha generado ningún tipo de problema de código, por lo que no se ha visto razón para impedírselo. 
+Respecto al entorno de desarrollo, se ha dado cierta libertad individual de cara a cuál o qué versión usar. La mayoría del grupo ha decidido utilizar VS Code, ya sea instalado a través de apt (Marta, Javier, Manuel y Carlos) o a través del Arch User Repository (Mario). Ana ha preferido utilizar PyCharm y esto no ha generado ningún tipo de problema de código, por lo que no se ha visto razón para impedírselo. 
 
 La versión de python utilizada es la 3.8, y para evitar conflictos con otras versiones que pudieran existir en los equipos de cada miembro se ha optado por declarar cada uno un entorno virtual con dicha versión siguiendo los pasos indicados en la práctica 1 de la asignatura:
 * Instalar python 3.8 y los paquetes necesarios para crear entornos virtuales.
@@ -146,6 +146,9 @@ En cuanto a problemas a destacar, comentamos que al implementar dashboard ya que
 
 
 ## Ejercicio de propuesta de cambio
+
+El cambio que se va a proponer será cambiar la forma en la que se muestran los datos estadísticos en la vista individualizada de dashboad. En primer lugar tendremos que cambiar el tipo de gráfico que vamos a representar. En la imagen que se introduce a continuación, se marca con un cuadro en rojo como estaba el código javascript para mostrar un gráfico de barras y en el recuadro verde la modificación que habrá que introducir para mostrar un diagrama de sectores.Estos cambios deberán introducirse en el fichero que se encuentra en la siguiente ruta: [decide](https://github.com/egc-decide-trebujena/decide/tree/develop)/[decide](https://github.com/egc-decide-trebujena/decide/tree/develop/decide)/[dashboard](https://github.com/egc-decide-trebujena/decide/tree/develop/decide/dashboard)/[templates](https://github.com/egc-decide-trebujena/decide/tree/develop/decide/dashboard/templates)/dashboard_with_pv.html. Una vez hecho esto habrá que comprobar si alguno de los tests se ha roto y en caso de que no se podrá proceder
+
 
 
 
