@@ -348,5 +348,11 @@ fácilmente adaptables a ambos sistemas.
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
+Durante este proyecto hemos podido, por primera vez, trabajar en un equipo de grandes dimensiones lo que ha supuesto un gran reto para nosotros pues, aún estando divididos en subequipos y organizados (con un coordinador por subequipo), hemos sido consciente de la importancia de una comunicación continua entre todos los miembros del proyecto y no centrarnos solo en nuestro módulo y tareas. Así, hemos conocido cómo es integrarse con otros equipos, a veces desconocidos, y estar dependiendo unos de otros para poder acabar los objetivos y alcance marcado. También, hemos aprendido la importancia de tener un coordinador, encargado de ser el responsable de comunicarse con el resto de compañeros y estando presentes en todas las reuniones que se hacían de integració. Esto ha hecho que el subequipo al completo haya estado en todo momento alerta de lo que pasaba en el resto de subgrupos.
+
+Es por tanto, que la comunicación y trabajo continuo haya sido clave para el éxito del proyecto. En líneas generales, estamos satisfechos del trabajo realizado, no solo por todas las funcionalidades implementadas y las nuevas herramientas que hemos tenido la oportunidad de aprender y que seguro usaremos en proyectos futuros (GitHub Actions y Docker), pero por como hemos gestionado el equipo al completo y la resolución de incidencias de forma rápida y sin malentendidos.
+
+Para futuros trabajos para el proyecto se propone para el módulo de autentificación la implementación de certificado digital, que aunque estaba propuesto entre las distintas funcionalidades a implementar, su alta complejidos hizo que obtásemos por funcionalidades más sencillas que sabíamos que seríamos capaces de completar con éxito.
+
 
 
