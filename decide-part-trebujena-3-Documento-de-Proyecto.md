@@ -20,12 +20,12 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -- | :--: | :--: | :--: | :--: | :--: | -- |
-| [Borrego Conde, Jaime](https://github.com/JaimeBorregoConde) | HH | CC | LoC | TT | II |<ul><li>Importaciones de censo (Excel)</li><li>Exportaciones de Censo (Excel)</li><li>Diseño para el módulo de dashboard</li></ul> |
-| [Campos Gil, Antonio](https://github.com/AntoCampos12) | HH | CC | LoC | TT | II |  Descripción breve  |
-| [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2) | 46 | CC | LoC | 7 | 6 | <ul><li>Grupos en censos (modelo)</li><li>Workflows de GitHub Actions</li><li>Diseño a nivel de proceso</li><li>Diseño de página de inicio, login y registro</li></ul>|
-| [Moscoso Bernal, Jaime](https://github.com/jaimemosber) | HH | CC | LoC | TT | II | Descripción breve |
-| [Muñoz Pérez, Enrique](https://github.com/enrmp) | HH | CC | LoC | TT | II | Descripción breve |
-| [Sánchez Mayorga, Alejandro](https://github.com/alexsm01) | HH | CC | LoC | TT | II | Descripción breve |
+| [Conde Marrón, Ana](https://github.com/anac29) | HH | CC | LoC | TT | II |<ul><li>Estadísticas del Dashboard</li><li>Creación de documentos de estadísticas</li></u>|
+| [Espinosa Rodríguez, Mario](https://github.com/Marioespiro) | HH | CC | LoC | TT | II | <ul><li>Modelo de pregunta con escaños</li><li>Postprocesado con algoritmo D'hondt</li></ul> |
+| [Padilla Tabuenca, Manuel Jesús](https://github.com/mpadillatabuenca) | 46 | CC | LoC | 7 | 6 | <ul><li>Algoritmo de recuento Borda</li></ul>|
+| [Ortiz Gutierrez, José Carlos](https://github.com/josecaog26) | HH | CC | LoC | TT | II | <ul><li>Cálculo de paridad en todas las votaciones</li></ul>| |
+| [Reyes López, Marta](https://github.com/martirl11) | HH | CC | LoC | TT | II | <ul><li>Respuestas echo bot de Telegram</li></ul> |
+| [Terroba Orozco, Javier](https://github.com/javi-11) | HH | CC | LoC | TT | II | <ul><li>Estadísticas por votación de dashboard</li></ul> |
 | **TOTAL** | | | | | | | |
 
 ## Integración con otros equipos
