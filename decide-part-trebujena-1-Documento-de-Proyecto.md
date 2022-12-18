@@ -19,7 +19,7 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -- | :--: | :--: | :--: | :--: | :--: | -- |
-| [Cambron Tocados, Vicente](https://github.com/vicato2000) | HH | CC | 511 | 8 | II |<ul><li>API Rest para usuarios</li></u>|
+| [Cambron Tocados, Vicente](https://github.com/vicato2000) | HH | 30 | 511 | 8 | II |<ul><li>API Rest para usuarios</li></u>|
 | [Cavero López, Francisco Javier](https://github.com/javiercavlop) | HH | CC | LoC | TT | II | <ul><li>Algo</li></u> |
 | [García Marín, José Luis](https://github.com/josgarmar31) | HH | CC | LoC | TT | II | <ul><li>Algo</li></u>|
 | [García Fernández, Alejandro](https://github.com/Alex-GF) | HH | CC | LoC | TT | II | <ul><li>Algo</li></u> |
