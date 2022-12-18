@@ -28,6 +28,7 @@ En este registro se añadirán todas las incidencias generadas por el resto de g
 |R-018|Traducir formulario de editar perfil con campo de genero|autenticacion|decide-part-trebujena-2|16/12/2022|Alta|Cerrado|
 |R-019|Los usuarios registrados desde sitios externos no tienen UserProfile; crashea la vista de perfil|autenticacion|decide-part-trebujena-2|18/12/2022|Alta|Cerrado|
 |R-020|Los mensajes de error no se están traduciendo|Traducción|decide-part-trebujena-1|18/12/2022|Alta| Cerrado |
+|R-021|Los nuevos mensajes de error de censo se tienen que traducir|Traducción|decide-part-trebujena-1|18/12/2022|Alta| Cerrado |
 
 
 </div>
