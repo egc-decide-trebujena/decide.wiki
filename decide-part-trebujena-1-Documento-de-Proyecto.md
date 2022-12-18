@@ -230,7 +230,120 @@ En resumen, se han desarrollado las siguientes funcionalidades:
 
 ## Entorno de desarrollo
 
+En nuestro proyecto hemos utilizado diferentes entornos de desarrollo y
+sistemas operativos para desarrollar nuestra aplicación Django, Decide. En esta
+sección, detallaremos los diferentes entornos de desarrollo y sistemas
+operativos utilizados por nuestro equipo (decide-part-trebujena-1) y
+explicaremos cómo se instalaron y configuraron para trabajar en nuestra
+aplicación.
 
+Un entorno de desarrollo (también conocido como entorno de programación o
+entorno integrado de desarrollo, IDE por sus siglas en inglés) es una
+aplicación que proporciona herramientas y funcionalidades para facilitar el
+proceso de desarrollo de un software. Estos entornos suelen incluir
+características como un editor de código, depurador, gestor de versiones y
+otras herramientas que facilitan la escritura, depuración y gestión del código
+fuente de una aplicación.
+
+En nuestro equipo, hemos utilizado dos entornos de desarrollo diferentes:
+Visual Studio Code (en adelante: VS Code) e PyCharm de JetBrains.
+
+VS Code, por su parte, es un **editor gratuito** y de código abierto,
+desarrollado
+por Microsoft, mientras que PyCharm es un **IDE**, de código abierto
+igualmente,
+desarrollado por JetBrains.
+
+Para utilizar cualquiera de estos entornos de desarrollo con nuestra aplicación
+Django, seguimos los siguientes pasos generales:
+
+1. Descargamos e instalamos el entorno de desarrollo en cuestión. Esto puede
+   hacerse desde la página web del proveedor del entorno.
+2. <p>Una vez instalado, el entorno de desarrollo se puede abrir y utilizar para comenzar a desarrollar la aplicación. Sin embargo, debemos realizar algunas configuraciones previas para que Decide pueda funcionar en nuestra máquina sin inconvenientes.</p><p>Al usar VS CODE es altamente recomendable realizar el paso 3. Con PyCharm, al ser un IDE, posee todos los recursos necesarios para programar en Python, por lo que podemos pasar directamente al paso 4.</p>
+3. Para continuar con el desarrollo en VS CODE, es altamente recomendable
+   instalar el paquete de extensiones para trabajar en Python. Estas pueden
+   añadirse a nuestra lista de extensiones con facilidad desde la pestaña
+   “Extensiones”.
+4. Una vez instalado, abrimos la carpeta de nuestro repositorio e iniciamos una
+   consola en nuestra máquina.
+5. Nos dirigimos (haciendo uso del comando cd) al directorio donde guardamos el
+   archivo: requirements.txt; ubicado (tomando como carpeta raíz la del
+   repositorio) en “decide/”.
+6. Activamos nuestro entorno virtual de Python.
+7. Ejecutamos: pip install -r requirements.txt; este comando instalará en
+   nuestro entorno virtual todas las dependencias necesarias para lanzar el
+   proyecto.
+8. Instalamos postgresql en nuestra máquina como base de datos y creamos un
+   usuario y una tabla con el nombre que deseemos para utilizar en la
+   aplicación.
+9. Concedemos permisos al usuario en la base de datos con: “GRANT ALL
+   PRIVILEGES ON DATABASE nombre_db TO user;” (este comando se ejecutará dentro
+   del terminal de postgres).
+10. Volvemos a nuestro repositorio y creamos una copia de
+    “local_settings.example.py” llamada “local_settings.py” y configuramos en
+    la DATABASES lo siguiente:
+    ```
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.postgresql',
+            'NAME': 'decidedb',
+            'USER': 'decideusr',
+            'PASSWORD':'complexpassword',
+            'HOST': 'localhost',
+            'PORT': '5432',
+        }
+    }
+    ```
+    y sustituimos en los campos: NAME, USER y PASSWORD, el nombre de la base de
+    datos, el username y la contraseña que hemos creado anteriormente.
+11. Con todo lo anterior, en ambas herramientas dejamos configurado el proyecto
+    de Decide.
+12. Para lanzar el proyecto, ejecutamos desde el directorio /decide del
+    repositorio lo siguiente:
+    > python manage.py makemigrations
+
+    > python manage.py migrate
+
+    > python manage.py loaddata inital_data.json
+     
+    > python manage.py compilemessages 
+
+    > python manage.py runserver
+
+    que dejará corriendo la aplicación en el puerto 8000 de localhost.
+
+En definitiva, VS Code y PyCharm han resultado ser excelentes opciones para
+nuestro equipo gracias a sus características y facilidad de uso. Ambos entornos
+ofrecen un editor de código completo con resaltado de sintaxis, autocompletado
+y herramientas de refactorización. Además, incluyen un depurador integrado que
+permite inspeccionar y depurar el código en tiempo real, y herramientas de
+gestión de versiones que facilitan el control de cambios y la colaboración con
+otros desarrolladores.
+
+Como hemos podido apreciar, la instalación y puesta en marcha de Decide es muy
+similar para ambos, pues lo realmente complejo se realiza fuera del entorno de
+desarrollo. Esto ha facilitado al equipo el arranque del proyecto, y nos ha
+permitido poder solucionar problemas que otros compañeros tenían aún usando
+herramientas diferentes.
+
+Por otro lado, también nos gustaría aclarar que en nuestro equipo se han
+utilizado incluso diferentes sistemas operativos. En concreto, tres de los
+cinco miembros del equipo han desarrollado nuestra aplicación en una máquina
+virtual/partición de disco con la imagen de Ubuntu, mientras que otros dos
+miembros lo han hecho en macOS, el sistema operativo por excelencia de Apple.
+Gracias a la similitud de ambos sistemas (sistemas UNIX), esta diferencia
+tampoco ha supuesto un gran impedimento para el equipo al comienzo del
+proyecto.
+
+En resumen, nuestro equipo ha utilizado diferentes entornos de desarrollo y
+sistemas operativos para desarrollar Decide, pero todos hemos coincidido en el
+uso de pyenv o virtualenv como gestor de entornos virtuales de python y en los
+pasos de instalación de la base de datos y los requisitos del proyecto. Hemos
+llegado a la conclusión de que, tanto VS Code como PyCharm, a pesar de sus
+grandes diferencias, son excelentes opciones como entornos de desarrollo.
+Además, consideramos que, tras su uso a lo largo del proyecto, es prácticamente
+indiferente utilizar macOS o Ubuntu, pues todas las guías de la asignatura son
+fácilmente adaptables a ambos sistemas.
 
 ## Ejercicio de propuesta de cambio
 
