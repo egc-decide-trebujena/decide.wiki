@@ -22,12 +22,12 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -- | :--: | :--: | :--: | :--: | :--: | -- |
-| [Conde Marrón, Ana](https://github.com/anac29) | HH | CC | LoC | TT | II |<ul><li>Estadísticas del Dashboard</li><li>Creación de documentos de estadísticas</li></u>|
-| [Espinosa Rodríguez, Mario](https://github.com/Marioespiro) | HH | CC | LoC | TT | II | <ul><li>Modelo de pregunta con escaños</li><li>Postprocesado con algoritmo D'hondt</li></ul> |
-| [Padilla Tabuenca, Manuel Jesús](https://github.com/mpadillatabuenca) | 46 | CC | LoC | 7 | 6 | <ul><li>Algoritmo de recuento Borda</li></ul>|
-| [Ortiz Gutierrez, José Carlos](https://github.com/josecaog26) | HH | CC | LoC | TT | II | <ul><li>Cálculo de paridad en todas las votaciones</li></ul>| |
-| [Reyes López, Marta](https://github.com/martirl11) | HH | CC | LoC | TT | II | <ul><li>Respuestas echo bot de Telegram</li></ul> |
-| [Terroba Orozco, Javier](https://github.com/javi-11) | HH | CC | LoC | TT | II | <ul><li>Estadísticas por votación de dashboard</li></ul> |
+| [Conde Marrón, Ana](https://github.com/anac29) | 60 | 38 | 894 | 6 | 6 |<ul><li>Estadísticas del Dashboard</li><li>Creación de documentos de estadísticas</li></u>|
+| [Espinosa Rodríguez, Mario](https://github.com/Marioespiro) | 60 | 15 | 257 | 6 | 8 | <ul><li>Modelo de pregunta con escaños</li><li>Postprocesado con algoritmo D'hondt</li></ul> |
+| [Padilla Tabuenca, Manuel Jesús](https://github.com/mpadillatabuenca) | 60 | 29 | 323 | 6 | 6 | <ul><li>Algoritmo de recuento Borda</li></ul>|
+| [Ortiz Gutierrez, José Carlos](https://github.com/josecaog26) | 60 | 11 | 242 | 6 | 6 | <ul><li>Cálculo de paridad en todas las votaciones</li></ul>| |
+| [Reyes López, Marta](https://github.com/martirl11) | 60| 23 | 303 | 6 | 7 | <ul><li>Respuestas echo bot de Telegram</li></ul> |
+| [Terroba Orozco, Javier](https://github.com/javi-11) | 60| 17 | 722 | 7 | 6 | <ul><li>Estadísticas por votación de dashboard</li></ul> |
 | **TOTAL** | | | | | | | |
 
 ## Integración con otros equipos
