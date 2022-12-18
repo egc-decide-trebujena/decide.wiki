@@ -23,7 +23,7 @@
 | [Cavero López, Francisco Javier](https://github.com/javiercavlop) | HH | CC | LoC | TT | II | <ul><li>Algo</li></u> |
 | [García Marín, José Luis](https://github.com/josgarmar31) | HH | CC | LoC | TT | II | <ul><li>Algo</li></u>|
 | [García Fernández, Alejandro](https://github.com/Alex-GF) | HH | CC | LoC | TT | II | <ul><li>Algo</li></u> |
-| [Dominguez Garoz, Irene Xiang](https://github.com/irenedguez) | HH | CC | LoC | TT | II | <ul><li>Algo</li></u> |
+| [Domínguez Garoz, Irene Xiang](https://github.com/irenedguez) | HH | CC | LoC | TT | II | <ul><li>Algo</li></u> |
 | **TOTAL** | | | | | | | |
 
 ## Integración con otros equipos
