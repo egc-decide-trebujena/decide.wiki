@@ -46,8 +46,6 @@ El presente documento del proyecto se ha realizado con el fin de sintetizar los 
 
 * Visión global del proceso de desarrollo: En este apartado se explica el proceso de desarrollo llevado por el equipo. Se atienden los aspectos que han influido, así como las herramientas utilizadas. Además, se detalla el trato de la gestión de incidencias, la gestión del código fuente, la gestión de la integración continua, además de la gestión de pruebas.
 
-En adición, y se expone un ejemplo de implementación de un cambio sobre el proyecto.
-
 * Entorno de desarrollo: En este punto se detalla el entorno de desarrollo y las herramientas utilizadas para realizar el proyecto. El framework sobre el que se construye el proyecto es Django en su versión 2.0, junto con la versión 3.8 de Python, y la versión de coverage 4.5.2 de PyPI. Además, se detallan las diferentes librerías que nos han otorgado las herramientas necesarias para implementar distintas funcionalidades del proyecto.
 
 * Ejercicio de propuesta de cambio: En este apartado se presenta un ejercicio con una propuesta de cambio específica. Para ello, se han de explicar los pasos detalladamente, incluyendo los comandos y las herramientas necesarias para la realización de dicho cambio. Este cambio debe demostrar todos los aspectos del proceso de evolución y gestión de la configuración del proyecto.
