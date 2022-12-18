@@ -56,7 +56,11 @@ El proyecto decide-part-trebujena nace como respuesta a las limitaciones que pos
 
 El flujo de información para un ciclo completo de la aplicación será el siguiente:
 1. Para poder acceder a la aplicación, el usuario deberá autenticarse, por lo que actuará el módulo de autenticación que confirmará el acceso de dicho usuario.
-2. Una vez autenticado, se deberá crear una votación. Para su creación, entrará en acción el módulo de Votación 
+2. Una vez autenticado, se deberá crear una votación. Para su creación, entrará en acción el módulo de Votación, que verá que el usuario está autenticado y permitirá la creación de la pregunta, las opciones y la votación.
+3. Una vez creada la votación, esta requiere de un censo para poder votar. Para ello, se usará el subsistema censo que incluye todo lo necesario para su creación y relación con las distintas votaciones.
+4. Con el censo creado, ya se puede iniciar la votación. Aquí entra el subsistema de cabina de votación, que permitirá a los usuarios tener una interfaz gráfica donde poder votar. Para cada votación, el submódulo MixNet encriptará el voto y a través del subsistema almacenamiento de Votos se almacenará en la base de datos.
+5. Se cierra la votación.
+6. Para hacer el recuento de votos, el subsistema MixNet aplicará un barajado de votos y se descifrarán para conseguir el anonimato de qué han seleccionado los usuarios. Una vez descifrados, el módulo de Post-procesado trabajará los datos para hacerlos coherentes y, a través de la Visualización de resultados se generá una interfaz gráfica donde observar los resultados obtenidos en la votación.
 
 La aplicación está desarrollada en el framework Django 2.0, haciendo uso de la versión 3.8 de Python. Este framework hace uso del patrón arquitectónico modelo-vista-plantilla (MVT) para su funcionamiento:
 
