@@ -68,7 +68,7 @@ Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin
 * Grupos de Censos: Se ha añadido la posibilidad de agrupar los censos según un atributo grupo, lo que facilita el entendimiento de la tabla de censos así como ayudar en la búsqueda y filtrado de un censo específico. Además, se otorga la posibilidad de agrupar censos que no tienen un grupo, lo que favorece el orden dentro del sistema.
 * Reutilización de Censos: Se otorga la posibilidad de reutilizar un censo ya establecido. Para ello, simplemente se debe saber la votación origen de ese censo y la votación a la que se quiere exportar.
 * Diseño para el subsistema de Censos: Para el diseño de este subsistema, se han creado una página principal para censos, donde se podrá gestionar todas las funcionalidades de la misma. Si el usuario registrado es administrador, podrá:
-* * Crear un Censo: Se ha modificado la vista para añadir el censo a partir del nombre de usuario, en vez de usar su id como ocurre en el panel de administración.
+   ** Crear un Censo: Se ha modificado la vista para añadir el censo a partir del nombre de usuario, en vez de usar su id como ocurre en el panel de administración.
 * Diseño para el subsistema de Visualización de Resultados:
 * Diseño para el subsistema Cabina de Votación:
 * Diseño para el subsistema Autenticación:
