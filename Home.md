@@ -18,6 +18,7 @@
 * [Documento de Usabilidad y Accesibilidad](https://drive.google.com/file/d/1B7i5IYsqYVSuLWeZT-kHjvY8evpjlMag/view?usp=sharing)
 
 ### decide-part-trebujena-3
+* [Documento de Proyecto](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-Documento-de-Proyecto)
 * [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-registro-de-incidencias)
-* [Diario de grupo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-diario-de-grupo)
+* [Diario del Equipo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-diario-del-Equipo)
 
