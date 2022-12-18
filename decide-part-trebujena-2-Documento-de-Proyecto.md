@@ -204,6 +204,16 @@ Quizás la mayor diferencia radica en el editor de código usado, entre los que 
 
 ## Ejercicio de propuesta de cambio
 
+En nuestro caso se propone una mejora en la distribución de las vistas, es decir, poder crear una visita guiada la primera vez que se entra en decide. Al entrar en decide por primera vez, puede ser complejo entender el funcionamiento de la aplicación, por ello, proponemos crear un pequeño tutorial para mostrar cada uno de los pasos.
+
+Para poder realizar esta propuesta, será necesario realizarla principalmente en javascript, usando modales y tooltips que nos permitan señalar cada una de las opciones disponibles.
+
+Será necesario añadir un script en cada una de las templates, en las cuales, se activará el código del javascript al entrar por primera vez. Un ejemplo sería el siguiente:
+
+![](https://cdn.discordapp.com/attachments/897421047807242260/1054109414279352400/decide.png)
+
+Probablemente, este cambio no afecte a los test actuales, pero sería conveniente añadir nuevos test que prueben que estos modales solo aparezcan cuando el usuario entre por primera vez. Para que no vuelvan a aparecer los modales, habría que añadir una cookie en el navegador, como inconveniente, cuando se elimine la cookie, volverán a aparecer los modales la primera vez que el usuario entre a decide.
+
 ## Conclusiones y trabajo futuro
 
 Tras haber cursado la asignatura, el haber realizado este proyecto nos ha enseñado cómo se trabajaría en un proyecto real. El aspecto más importante de ello ha sido aprender a integrarnos con otros equipos que estuviesen trabajando en el mismo proyecto, lo que suponía que para algunos incrementos funcionales que estaban implementando un equipo, podrían requerir la funcionalidad de otro equipo del proyecto, ya que cada uno de estos equipos estaba centrado en un módulo del proyecto Decide. 
