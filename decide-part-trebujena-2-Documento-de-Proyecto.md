@@ -74,7 +74,11 @@ Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin
    * Reutilización de Censos: Permite a través de un formulario la funcionalidad de reutilización explicada anteriormente.
    * Importación y Exportación de Excel: Las importaciones se han realizado a través de un formulario de selección de documentos, mientras que las exportación se realizan a través de un botón.
 
-* Diseño para el subsistema de Visualización de Resultados:
+* Diseño para el subsistema de Visualización de Resultados: De igual forma que en el apartado anterior, se ha creado una página principal para la gestión de la visualización de resultados. En esta página, si se tiene el rol de administración, se podrá acceder a las siguientes vistas:
+   * Panel de Control Global: Es el panel que controla todos los resultados de la aplicación. Se ha realizado un diseño responsivo a través de tablas, y se ha hecho uso de bootstrap y vue para hacer un diseño más amigable al administrador. Recoge todos los datos extraidos y procesados por decide-part-trebujena-3.
+   * Botón Descargar Estadísticas: Para descargar un documento con las estadísticas del panel global
+   * Botón acceso al Bot de Telegram: Botón para acceder al bot de estadísticas creado por decide-part-trebujena-3
+\tEn caso de que el usuario no sea administrador, tendrá acceso a la vista de paneles individuales, que ofrece una perspectiva muy visual de los datos para una votación concreta.
 * Diseño para el subsistema Cabina de Votación:
 * Diseño para el subsistema Autenticación:
 
