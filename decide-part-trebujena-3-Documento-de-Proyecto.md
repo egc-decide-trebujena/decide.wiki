@@ -30,20 +30,20 @@
 
 ## Integración con otros equipos
 
-- [decide-art-trebujena-1](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-1): la integración se ha dado principalmente con nuestra aportación en Diseño, pues nos encargamos de reestructurar la interfaz gráfica de su módulo de Autenticación en cuanto a usabilidad y accesibilidad. A su vez, ellos se encargan de traducir nuestras interfaces. Por tanto, el proceso está bien definido:
-    - Ellos hacen su funcionalidad (si la vista es de sus módulos)
-    - Nosotros la rediseñamos para dejarla "bonita", pero sin entrar mucho en detalle
-    - Ellos la traducen
-    - Nosotros le damos los retoques finales y aseguramos accesibilidad y usabilidad
-- [decide-part-trebujena-3](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-3): la integración con este equipo se da en el rediseño de su interfaz de Visualización para hacerla más accesible y usable.
-
+- [decide-part-trebujena-1](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-1): 
+     -Este grupo se ha encargado de hacer la parte de autenticación con social accounts y otros métodos. Por ello esto se ha tenido que integrar con el resto de equipos pues en sus inicios de sesión se tendrían que generar tokens necesarios para acceder a las vistas de administrados.
+     -Este equipo también se ha ocupado de traducir decide y debido a que se han generado nuevas vistas para dashboard la integración fue necesaria para que estas vistas también estuviesen disponibles en más idiomas.
+    -Dado que este grupo manejaba los usuarios de la página la incidencia de crear un campo género fue redirigida a ellos para que fuese posible hacer cálculos de paridad.
+- [decide-part-trebujena-2](https://github.com/orgs/egc-decide-trebujena/teams/decide-part-trebujena-2): este equipo se ocupará del diseño de las vistas y la importación de censos.
+    -En lo que se refiere a las vistas todas las creadas tuvieron que ser modificadas por diseño para que cumpliese los principios de usabilidad y accesibilidad.
+     
 ## Resumen ejecutivo
 
 
 
 ## Descripción del sistema
 
-El proyecto decide-part-trebujena nace como respuesta a las limitaciones que posee el proyecto de [decide original](https://github.com/EGCETSII/decide). Esta aplicación web es un sistema de voto electrónico que permite, a través de un censo, gestionar y controlar distintas votaciones, así cómo extraer estadísticas de las mismas. Para la construcción de este proyecto, se ha subdividido en 8 módulos distintos, para favorecer una alta cohesión y un bajo acoplamiento. Estos subsistemas son:
+El proyecto decide-part-trebujena nace como respuesta a las limitaciones que posee el proyecto de [decide original](https://github.com/EGCETSII/decide). Esta aplicación web es un sistema de voto electrónico que permite, a través de un censo, gestionar y controlar distintas votaciones, así cómo extraer estadísticas básicas de las mismas. Para la construcción de este proyecto, se ha subdividido en 8 módulos distintos, para favorecer una alta cohesión y un bajo acoplamiento. Estos subsistemas son:
 * Autenticación: Modulo encargado de la gestión del registro e inicio de sesión de los usuarios y votantes.
 * Censo: Se encarga de la gestión de grupos de personas con autorización a una votación concreta. 
 * Votaciones: Se encarga de la creación y gestión de votaciones, así como sus correspondientes opciones y preguntas.
@@ -61,8 +61,15 @@ La aplicación está desarrollada en el framework Django 2.0, haciendo uso de la
 
 * Plantilla: la plantilla es un archivo que contiene la estructura de la interfaz de usuario de la aplicación. Se utiliza para separar la lógica de la aplicación de la presentación de la misma, lo que permite que diferentes vistas compartan la misma plantilla y solo cambien la información específica que se muestra. En decide-part-trebujena, se ha hecho uso del framework BootstrapVue para la construcción de plantillas responsivas y adaptables a los formatos contemplados en las nuevas tecnologías.
 
-Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin embargo, se han realizado una serie de cambios para ampliar el alcance del mismo, y tener un sistema mucho más completo en la mayoría de sus apartados. Este documento se centrará en aquellos cambios realizados por el subgrupo decide-part-trebujena-2:
-*  Importación y Exportación de Censos: Se ha añadido la capacidad de poder incluir y extraer la información acerca del censo contenido en la aplicación. Para ello, se ha hecho uso de la librería [django-import-export](https://github.com/django-import-export/django-import-export), que permite el uso de varios formatos para dicho proceso. Sin embargo, y como se verá en el apartado de diseño, se ha planteado el proyecto de manera que un usuario administrador pase lo menos posible por el panel de administración por defecto, lo que choca con el propósito de esta librería. Por tanto, también se han realizado importaciones de censo en formatos excel, csv y json de forma manual, haciendo uso de la librería pandas. En cuanto a la exportación, se ha incluido el formato excel como única salida.
+Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin embargo, se han realizado una serie de cambios para ampliar el alcance del mismo, y tener un sistema mucho más completo en la mayoría de sus apartados. Este documento se centrará en aquellos cambios realizados por el subgrupo decide-part-trebujena-3:
+*  Visualización de estadísticas generales de dashboard: esta funcionalidad recoge los datos de las votaciones y elabora estadísticas que posteriormente se presentarán a modo de panel de dashboard. Podemos visualizar los usuarios de la aplicación, el porcentaje del censo que ha votado una votación y el número de encuestas votadas por usuario. Estos datos son en tiempo real por lo que no es necesario que la votación haya finalizado y se haya hecho el recuento.
+*  Creación de documento con estadísticas: se crea un documento pdf a partir de los datos del tablero dashboard. Esto será útil para poder llevar lo que aporta la aplicación a otros ámbitos. Se llevó a cabo creando un documento html con los datos generados y conviritiéndolo a pdf.
+*  Algoritmo de recuento borda: Se ha implementado la capacidad de realizar votaciones de ordenación, es decir, que hacen uso de algoritmos de recuento borda. Este algoritmo toma las votaciones que ha dado el usuario y dependiendo del orden que ha especificado se le asigna un valor u otro, este valor fluctúa entre 1 y N, siendo N el número de opciones disponibles. Es decir, en una votación con 3 opciones, la primera que seleccione el usuario tendría puntuación de 3 y la última 1. En cuanto a la integración de esta funcionalidad con el resto de módulos, podemos decir que es "limpia" ya que el algoritmo toma y devuelve los datos actuando como una caja negra.
+*  Paridad: Tomando el campo que ha implementado el grupo decide-part-trebujena-1 de género en cada votante, se ha realizado un algoritmo que una vez se hace el recuento de una votación, se comprueba el número de votantes femeninos, masculinos y otros, y se comprueba si esta votación cumple paridad o no, indicándolo de una forma clara en la vista de visualización de resultados.
+*  Postprocesado con algoritmo D'Hondt: Para la realización de esta tarea se creó en primera instancia un nuevo tipo de pregunta en el modelo de votaciones, el cual indicaba al módulo de postprocesado que se le debía aplicar el algoritmo de D'Hondt a sus resultados. Tras implementar esta versión inicial de esta funcionalidad con un número de escaños fijos en el cálculo, se añadió al modelo un atributo escaños variable. Tras muchas dudas sobre cómo realizar dicho cambio de forma que fuera invisible para el resto de tipos de votación, finalmente se declaró el tipo DHondtQuestion en el modelo, el cual hereda de Question, permitiendo dicha distinción modificar las vistas de administración de la forma deseada.
+*  Visualización de dashboard de una votación concreta: Esta funcionalidad consiste en recoger todos los datos de los diversos tipos de votaciones, incluyendo las implementadas en el módulo de postprocesado, y mostrarlas de una manera más intuitiva y cómoda de cara al usuario, empleando entre otros elementos varías gráficas para saber cuál ha sido el resultado final, cuantos usuarios votaron y cuantos no y la paridad de las votaciones. Además de esto hay varios campos de texto con mensajes personalizados para mostrar algunos de estos datos, como son el estado de la votación o el mensaje acerca de si se ha cumplido la paridad.
+*  Creación de bot de Telegram el cual a traves de unos comandos que el usuario le pasa da información de los ratos recogidos por dashboard la cual incluye  datos de las votaciones y la elaboración de estadísticas. Los comandos a disposición del usuario son los básicos (start y help) para que pueda entender como usar el resto de comandos que dan acceso a el número de usuarios de la aplicación, las votaciones, la votaciones con sus participantes, los porcentajes de participación en las votaciones y e información de una votación concreta.
+
 
 
 ## Visión global del proceso de desarrollo
