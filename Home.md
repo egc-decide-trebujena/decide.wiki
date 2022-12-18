@@ -20,5 +20,5 @@
 ### decide-part-trebujena-3
 * [Documento de Proyecto](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-Documento-de-Proyecto)
 * [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-registro-de-incidencias)
-* [Diario del Equipo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-diario-del-Equipo)
+* [Diario del Equipo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-diario-de-grupo)
 
