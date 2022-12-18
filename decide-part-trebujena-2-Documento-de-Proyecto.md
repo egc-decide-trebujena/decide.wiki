@@ -79,7 +79,7 @@ Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin
    * Botón Descargar Estadísticas: Para descargar un documento con las estadísticas del panel global
    * Botón acceso al Bot de Telegram: Botón para acceder al bot de estadísticas creado por decide-part-trebujena-3
 
-&emspEn caso de que el usuario no sea administrador, tendrá acceso a la vista de paneles individuales, que ofrece una perspectiva muy visual de los datos para una votación concreta.
+   En caso de que el usuario no sea administrador, tendrá acceso a la vista de paneles individuales, que ofrece una perspectiva muy visual de los datos para una votación concreta.
 * Diseño para el subsistema Cabina de Votación:
 * Diseño para el subsistema Autenticación:
 
