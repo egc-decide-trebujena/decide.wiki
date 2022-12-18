@@ -116,15 +116,43 @@ Habrá que informar al subgrupo que se encarga de diseño pues cualquier cambio 
 6. Por último una vez completada la tarea se pasa a la columna de Done.
 
 ## Entorno de desarrollo
-Respecto al entorno de desarrollo, se ha dado cierta libertad individual de cara a cuál o qué versión usar. La mayoría del grupo ha decidido utilizar **VS Code**, ya sea instalado a través de apt (Marta, Javier, Manuel y Carlos) o a través del **Arch User Repository** (Mario). Ana ha preferido utilizar **PyCharm** y esto no ha generado ningún tipo de problema de código, por lo que no se ha visto razón para impedírselo. La versión de python utilizada es la 3.8, y para evitar conflictos con otras versiones que pudieran existir en los equipos de cada miembro se ha optado por declarar cada uno un entorno virtual con dicha versión siguiendo los pasos indicados en la práctica 1 de la asignatura. Las dependencias de la aplicación han sido definidas en un requirements.txt, de tal forma que, si un desarrollador se baja de cero el repositorio, lo único que tenga que hacer para poder ejecutarlo es: crearse el entorno virtual de **python 3.8** y activarlo, instalar las dependencias con `pip install -r requirements.txt`, instalarse postgres, configurarlo y crear una base de datos, modificar los cambios pertinentes en el local_settings.py, realizar las migraciones y ejecutar con `python manage.py runserver`.
-Para la mayoría de dependencias de la aplicación, con motivo de evitar posibles problemas futuros de versionado, se instalaba primeramente la dependencia mediante `pip install nombrepaquete`, se comprobaba la versión que pip instalaba, y se indicaba la misma en el requirements.txt para el resto de desarrolladores con "nombrepaquete==versión" .
+respecto al entorno de desarrollo, se ha dado cierta libertad individual de cara a cuál o qué versión usar. La mayoría del grupo ha decidido utilizar VS Code, ya sea instalado a través de apt (Marta, Javier, Manuel y Carlos) o a través del Arch User Repository (Mario). Ana ha preferido utilizar PyCharm y esto no ha generado ningún tipo de problema de código, por lo que no se ha visto razón para impedírselo. 
+
+La versión de python utilizada es la 3.8, y para evitar conflictos con otras versiones que pudieran existir en los equipos de cada miembro se ha optado por declarar cada uno un entorno virtual con dicha versión siguiendo los pasos indicados en la práctica 1 de la asignatura:
+* Instalar python 3.8 y los paquetes necesarios para crear entornos virtuales.
+* Navegar hasta la carpeta en la que queremos crear dicho entorno virtual.
+* Introducir la instrucción  __python3.8 -m venv pyEnv__ en la cual __pyEnv__ sería el nombre que le queremos dar a dicho entorno.
+* Cada vez que queramos activarlo ejecutaremos la instrucción __source rutaAPyEnv/bin/activate__.
+
+Para la gestión de bases de datos se ha utilizado postgres en su última versión, la instalación es de la siguiente forma:
+* En el terminal de linux, cambiar al superusuario postgres (que por defecto tiene la contraseña de administrador de nuestro equipo) con __sudo su - postgres__.
+* Crear un usuario con `psql -c "create user NOMBREUSUARIO with password 'CONTRASEÑA'".`
+*  Crear la base de datos y otorgar su autiría al usuario enteriormente creado con `psql -c "create database NOMBREDB owner NOMBREUSUARIO`.
+* Para que se puedan ejecutar correctamente los tests de la aplicación, se otorgará al usuario de postgres creado la capacidad de manipular a gran escala la base de datos con `psql -c “alter user NOMBREUSUARIO createdb`.
+
+De cara a la configuración del local_settings.py, los cambios a destacar consisten en declarar localhost como la url base de la aplicación (para poder realizar pruebas de producción en local) e indicar nuestro usuario de postgres, su contraseña y el nombre de la base de datos creada.
+
+Las dependencias de la aplicación han sido definidas en un requirements.txt, de tal forma que, si un desarrollador se baja de cero el repositorio, lo único que tenga que hacer para poder ejecutarlo es:
+* Crearse el entorno virtual de python 3.8 y activarlo.
+* Instalar las dependencias con `pip install -r requirements.txt`.
+* Instalarse postgres, configurarlo y crear una base de datos.
+* Modificar los cambios pertinentes en el local_settings.py.
+* Realizar las migraciones con `python manage.py makemigrations` y `python manage.py migrate` (en ese orden).
+* Ejecutar con `python manage.py runserver`.
+
+Para la mayoría de dependencias de la aplicación, con motivo de evitar posibles problemas futuros de versionado, se instalaba primeramente la dependencia mediante `pip install nombrepaquete`, se comprobaba la versión que pip instalaba, y se indicaba la misma en el requirements.txt para el resto de desarrolladores con "nombrepaquete==versión".
+
+En cuanto a problemas a destacar, comentamos que al implementar dashboard ya que es una aplicación nueva de django que no existía previamente, por lo que inicialmente solo funcionaba en los dispositivos de los miembros de visualización pero en ningún otro. Descubrimos que la causa era que no se encotraba definido en el settings general de decide y sí en nuestros local_settings, por lo que finalmente tras un par de reuniones conseguimos configurar el settings de decide correctamente y quitar de nuestros local_settings algunas partes que sobreescribían el de decide, dejando finalmente solo lo importante. Tras esto comprobamos su funcionamiento en varios dispositivos y fue exitoso.
 
 
 ## Ejercicio de propuesta de cambio
 
+
+
 ## Conclusiones y trabajo futuro
 Trabajar en este propuesto nos ha permitido conocer de primera mano lo que supone integrarse con distintos equipos de desarrollo. Esto es algo que no habíamos hecho nunca y pese a que en un inicio no lo veíamos como algo demasiado complejo pues casi decidimos hacer un part de 4 grupos, nos hemos dado cuenta de que es más difícil de lo que pensábamos. Es evidente que hablábamos desde la ignorancia. Es cierto que en un inicio nos centramos en hacer las partes de las funcionalidades que fuesen individuales pero cuando llegó el momento de integrarse surgieron los problemas. No obstante, con el trascurso del proyecto esto se hizo más cotidiano y resolver conflictos era una tarea más fácil y rápida.
 a continuación se presentan mejoras que pensamos que se pueden introducir en decide:
-* **Pregunta de formato texto libro con algoritmo de clasificación de texto**: este módulo tendrí que ser desarrollado por varias personas pues tendría la parte de introducir y manejar un nuevo tipo de votación además de su posterior post-procesado para clasificar las respuestas de texto.
+* **Pregunta de formato texto libre con algoritmo de clasificación de texto**: este módulo tendría que ser desarrollado por varias personas pues tendría la parte de introducir y manejar un nuevo tipo de votación además de su posterior post-procesado para clasificar las respuestas de texto.
+* **Recogida y tratamiento de datos estadísticos provenientes de otras plataformas**: recoger datos estadísticos generados por ejemplo las encuestas de Telegram, y partir de estos datos crear estadísticas y mostrarlas en el dashboard.
 
 
