@@ -65,9 +65,9 @@ La aplicación está desarrollada en el framework Django 2.0, haciendo uso de la
 Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin embargo, se han realizado una serie de cambios para ampliar el alcance del mismo, y tener un sistema mucho más completo en la mayoría de sus apartados. Este documento se centrará en aquellos cambios realizados por el subgrupo decide-part-trebujena-2:
 * Importación y Exportación de Censos: Se ha añadido la capacidad de poder incluir y extraer la información acerca del censo contenido en la aplicación. Para ello, se ha hecho uso de la librería [django-import-export](https://github.com/django-import-export/django-import-export), que permite el uso de varios formatos para dicho proceso. Sin embargo, y como se verá en el apartado de diseño, se ha planteado el proyecto de manera que un usuario administrador pase lo menos posible por el panel de administración por defecto, lo que choca con el propósito de esta librería. Por tanto, también se han realizado importaciones de censo en formatos excel, csv y json de forma manual, haciendo uso de la librería pandas. En cuanto a la exportación, se ha incluido el formato excel como única salida.
 
-* Grupos de Censos:
-* Reutilización de Censos:
-* Diseño para subsistema de Censos:
+* Grupos de Censos: Se ha añadido la posibilidad de agrupar los censos según un atributo grupo, lo que facilita el entendimiento de la tabla de censos así como ayudar en la búsqueda y filtrado de un censo específico. Además, se otorga la posibilidad de agrupar censos que no tienen un grupo, lo que favorece el orden dentro del sistema.
+* Reutilización de Censos: Se otorga la posibilidad de reutilizar un censo ya establecido. Para ello, simplemente se debe saber la votación origen de ese censo y la votación a la que se quiere exportar dicho censo.
+* Diseño para el subsistema de Censos: 
 * Diseño para el subsistema de Visualización de Resultados:
 * Diseño para el subsistema Cabina de Votación:
 * Diseño para el subsistema Autenticación:
