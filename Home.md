@@ -8,6 +8,7 @@
 ## Equipos
 
 ### decide-part-trebujena-1
+* [Documento de Proyecto](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-1-Documento-de-Proyecto)
 * [Diario de Equipo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-1-Diario-del-Equipo)
 * [Registro de Incidencias](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-1-registro-de-incidencias)
 
