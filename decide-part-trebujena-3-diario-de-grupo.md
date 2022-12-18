@@ -95,7 +95,6 @@ Diario de Equipo
 * Resumen: Reunión para acordar el orden de finalización de módulos para poder trabajar de forma simultánea y conseguir más eficacia.
 * Acuerdos tomados:
     * Acuerdo 2022-03-01: Orden de finalización de módulos y actividades de cada módulo pendientes por grupo.
-
     * Acuerdo 2022-03-02: Definición de hecho. Para finalizar una tarea, debe comprobarse con pruebas y mediante una política de *pair review*. Si el revisor considera necesaria una refactorización, debe reiniciarse el proceso de revisión.
 
 ### Acta 2022-04
