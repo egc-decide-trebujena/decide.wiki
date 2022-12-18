@@ -81,10 +81,10 @@ Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin
 
    En caso de que el usuario no sea administrador, tendrá acceso a la vista de paneles individuales, que ofrece una perspectiva muy visual de los datos para una votación concreta.
 * Diseño para el subsistema Cabina de Votación:
-* Diseño para el subsistema Autenticación:
+* Diseño para el subsistema Autenticación: Se ha trabajado conjuntamente con decide-part-trebujena-1 para el diseño del inicio de sesión, del registro y del perfil de un usuario. Se ha realizado a través de formularios haciendo uso de la librería Bootstrap y sus iconos. Permite un uso mucho más rápido y amigable con un usuario desconocedor de decide, sustituyendo su login genérico por uno mucho más apropiado con el proyecto planteado.
 
 
-* Actions para Github:
+* Actions para Github: Se ha modificado el workflow original de decide, para que solo se active cuando se hace un push a la rama develop, ya que es la rama donde confluyen los cambios, además de que, por la organización pactada entre los distintos part de decide-trebujena, es la rama que sirve como muro de contención para llegar a main. Se ha actualizado la versión de Postgresql a la 14.5, se han actualizado las versiones usadas en los steps (checkout y setup-python), ya que las usadas en la versión original tienen avisos de ser deprecadas. También se realiza el makemigrations. Adicionalmente, se ha creado un nuevo workflow para las releases que se activará para cada push con etiqueta, que reutiliza el workflow anterior para comprobar que pases todos los test y, si todo funciona correctamente, se construye una release de GitHub con la etiqueta indicada. Por conveniencia, solo se harán push con etiqueta a la rama main o develop.
 
 ## Visión global del proceso de desarrollo
 
