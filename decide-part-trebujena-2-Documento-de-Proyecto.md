@@ -96,6 +96,86 @@ Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin
 
 ## Visión global del proceso de desarrollo
 
+El proceso de desarrollo del equipo se explicará atendiendo a diferentes aspectos que han influido sobre el mismo y las herramientas que se han empleado. En primer lugar, se tratará la gestión de incidencias, es decir, cómo se transmite un problema para solucionarlo. Posteriormente, se explicará la manera en la que el equipo gestiona el código, así como la forma de integrar, de forma continua, los cambios realizados. A continuación, se ofrecerá información acerca de la gestión de las pruebas y, finalmente, se incluye un ejemplo de cambio sobre el proyecto.
+
+### Incidencias
+
+Las incidencias del proyecto se han gestionado de dos formas. Por un lado, con las denominadas "incidencias de registro" y por otro, con las "incidencias de tablero".
+
+Las incidencias de registro son peticiones externas que realizan otros grupos sobre el trabajo propio, bien para añadir funcionalidades, bien para corregir errores o cualquier otro motivo. El registro es un documento alojado en la [wiki del repositorio](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-2-registro-de-incidencias) del proyecto, y cada grupo posee uno. Una entrada de dicho registro está formada por los siguientes atributos:
+* **id**: sigue el patrón ```R-xxx```, comenzando en 000.
+* **Descripción**: se detalla la incidencia de manera concisa para que no pueda llevar a confusión.
+* **Módulo**: en decide-trebujena se completan _issues_ asignadas cada una a su módulo correspondiente, tales como el módulo de diseño, el módulo de censo, el módulo de post-procesado…
+* **Grupo solicitante**
+* **Fecha de creación**
+* **Urgencia**: baja, media o alta.
+* **Estado**: abierto, en desarrollo, cerrado.
+
+El equipo de trabajo, periódicamente, revisa este registro, y al advertir una incidencia nueva, la marca como "en desarrollo" y se traslada al tablero de incidencias. Cuando se solventa, la entrada del registro se marca como "cerrado". Por otro lado se encuentran las incidencias de tablero, que como se ha mencionado, surgen de peticiones externas, aunque también surgen de tareas propuestas internamente. Estas incidencias de tablero o _issues_ se alojan en un proyecto de GitHub, y cada incidencia posee los siguientes atributos:
+* **Título**: sigue el formato ```feature-#issue/<módulo>-<descripción>```
+* **Descripción**: detalle de la incidencia a resolver.
+* **Asignados**: quién o quiénes se encargan de la incidencia.
+* **Etiquetas**: ofrecen mayor detalle sobre la tarea que se está realizando, gracias a las etiquetas se permite diferenciar entre issues que traten sobre:
+    * Mejoras en la aplicación
+    * Solución de bugs
+    * Documentación
+    * Corrección de código duplicado
+    * Test
+    * O en caso de necesitar ayuda de otros miembros del grupo existe una etiqueta
+* **Estado**: columna del tablero.
+* **Prioridad**: urgente, alta, media, baja.
+* **Tamaño** (opcional): extragrande, grande, mediana, pequeña, diminuta.
+
+Cuando una incidencia de tablero se crea, se coloca en la columna "New". Una vez se asigna a una persona, la incidencia se desplaza a la columna "Backlog", donde espera hasta que el encargado piense que la puede comenzar en un futuro cercano. Entonces, la incidencia se mueve a la columna "Ready", y una vez se dedica a ella, se recoloca en "In Progress". Cuando la persona encargada piense que está la incidencia resuelta, generalmente se mueve la incidencia a la columna "In review" abre una _pull request_ y espera a que sea aprobada por un revisor. Finalmente, una vez la _pull request_ se haya fusionado con la rama adecuada, la incidencia se cierra y se coloca en la columna "Done".
+
+### Gestión del código fuente
+
+Todo el código fuente del proyecto se ha almacenado en un repositorio de GitHub. Para poder organizar mejor el trabajo, se definió junto a los otros grupos del proyecto una metodología para gestionar las ramas. En total, se han definido seis tipos de ramas, descritas a continuación:
+* **main**: rama principal, guarda la última versión probada y ejecutable lista para producción.
+* **develop**: rama que guarda las funcionalidades de los módulos que han sido completadas y probadas a través de pruebas.
+* **module/<nombre>**: a raíz de la rama develop se crean módulos que agrupan las funcionalidades relacionadas, como “module/censo” o “module/diseño”.
+* **feature/#issue**: estas ramas cuelgan de las ramas de módulo. Se usan para desarrollar las funcionalidades de forma atómica.
+* **hotfix**: rama para corregir bugs en producción.
+* **milestone/x**: rama temporal para mostrar el avance del proyecto sin preocuparse de las pruebas ni de que las funcionalidades estén totalmente terminadas.
+
+La gestión de las ramas en sí se centra en las normas a la hora de combinar cambios sobre la aplicación. Se resumen en cuatro reglas, enumeradas a continuación:
+1. Las ramas _feature_ se pueden fusionar con la rama de su _módulo_ correspondiente a través de una _pull request_ una vez se considere terminada. Un miembro que no haya participado en ella debe revisar y aprobar la 
+2. Las ramas de _módulo_ se pueden fusionar con con _milestone_ en el caso del segundo milestone y con _develop_ para el tercero a través de una _pull request_, que debe ser aceptada por dos personas revisoras, del propio grupo o 
+3. Las ramas _miletone_ se vuelcan a los módulos para seguir en el siguiente 
+4. La rama _develop_ se fusiona con _main_ a través de una pull request revisada por un miembro de cada grupo del proyecto.
+
+Por otra parte, la gestión de versiones es sencilla. Se emplea el formato `vX.Y.Z`, donde `X` aumenta con cada _push_ a la rama _main_, `Y` aumenta con cada _push_ a _develop_ y `Z` aumenta con cada _push_ a _develop_ que solo corrija errores o contenga cambios menores. La versión inicial es de _develop_ y se considera la `v0.1.0`.
+
+El último aspecto de la gestión del código fuente son los ficheros ignorados, que en el caso de este proyecto son, de manera general, los ficheros de configuración local, las carpetas de migraciones y los ficheros de configuración del entorno de desarrollo, pues son personales y subirlos al repositorio podría generar conflictos innecesarios.
+
+### Pruebas
+
+Una funcionalidad se desarrolla en la rama feature correspondiente. Cuando se da por finalizada, debe pedirse una pull request hacia su respectivo módulo, pero para que ese módulo pueda integrar los cambios en la rama develop, la funcionalidad debe estar probada. Por tanto, se han desarrollado ciertas técnicas para realizar pruebas sobre el código. Las principales, han sido:
+* Test basados en maximizar la **cobertura** de código.
+* Test basados en **errores conocidos**, es decir, definir test con base en los errores que han surgido al probar manualmente la aplicación.
+* Test **CRUD**: conjunto de pruebas que siguen la estructura "Creación, Actualización y Eliminación", probando las operaciones básicas sobre un modelo.
+
+Las pruebas realizadas se han desarrollado a través del framework de Django en el caso de las pruebas unitarias y de modelo. Para las pruebas de vistas, se ha empleado Selenium, y para las de carga, se ha utilizado Locust. Excepto esta última, todos las pruebas están incluidas en el ciclo de integración continua del proyecto.
+
+### Integración continua
+
+Ejecutar las pruebas manualmente cada vez que se realizan cambios es tedioso, sobre todo en las ramas más conflictivas. Por tanto, en el proyecto se han definido ciertos procesos de integración continua. Cuando se actualiza la rama _develop_ a través de un _push_, es decir, cuando una funcionalidad está completada y probada, se activa un _workflow_ de GitHub Actions, que despliega el proyecto, lo construye y ejecuta tanto las pruebas como un análisis estático sobre el código gracias a la herramienta Codacy. Este proceso permite realizar las pruebas mientras se sigue trabajando, y analizar si el código presenta problemas potenciales.
+
+Así mismo, en consenso con el resto de grupos, se ha definido una práctica que consiste en subir las  etiquetas de versionado solo a las ramas _develop_ y _main_, lo que desencadena la ejecución de un segundo _workflow_, el cual recicla el proceso del primero, y en caso de no tener fallos, genera una release para el proyecto con dicha versión.
+
+### Ejemplo de implementación de un cambio
+
+En resumen, el proceso de desarrollo del equipo puede resumirse en el siguiente diagrama:
+![diagrama de proceso](https://user-images.githubusercontent.com/80269999/208306332-9f54d634-5224-4731-a117-0b77f030044b.png)
+
+Por ejemplo, supóngase que se se desea modificar el modelo de los censos para añadir un atributo nuevo. En ese caso, el desarrollador encargado de la incidencia (número 123) crearía una rama `feature/123` a partir de la rama `module/censo`, pues el cambio afecta a ese sistema concreto. Una vez se ha completado el problema, se suben los cambios locales a la rama de _feature_, y se abre una _pull request_ hacia module/censo, en la que el desarrollador asigna a un compañero que no haya participado en la incidencia. 
+
+Mientras tanto, el mismo desarrollador diseña y crea las pruebas adecuadas para el cambio. En este caso, por ejemplo, podrían realizarse pruebas unitarias sobre el modelo, y a lo mejor, si se diera el caso, actualizar otras pruebas. Tras ello, bien se puede abrir una nueva _pull request_ o se actualiza la que estaba pendiente.
+
+Cuando el módulo contiene los cambios probados, se abre otra _pull request_, esta vez hacia la rama _develop_. La petición debe ser aprobada por un par de miembros, que pueden ser del mismo grupo o de otro grupo del proyecto. Cuando esto sucede, se activa el _workflow_ general, para comprobar que los cambios no presentan taras.
+
+Con los cambios en _develop_, el desarrollador u otro miembro encargado sube una etiqueta con la nueva versión del proyecto, que desencadena el segundo _workflow_. Si termina satisfactoriamente, se genera automáticamente una nueva release del proyecto. Por último, los cambios llegarán a la rama _main_, es decir, a producción, cuando los tres grupos del proyecto consideren que la rama develop está preparada y contiene las funcionalidades planificadas.
+
 ## Entorno de desarrollo
 
 Decide-part-trebujena sigue en cierta medida los pasos de su predecesora e intenta por tanto, ser fiel en la mayoría de versiones que se utilizaban anteriormente y que si no daban problemas, no han sido reemplazadas. 
