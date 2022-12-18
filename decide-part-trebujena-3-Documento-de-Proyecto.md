@@ -14,6 +14,8 @@
 
 ## Enlaces de interés
 * [Repositorio de código](https://github.com/egc-decide-trebujena/decide)
+* [Diario del grupo](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-diario-de-grupo)
+* [Registro de incidencias](https://github.com/egc-decide-trebujena/decide/wiki/decide-part-trebujena-3-registro-de-incidencias)
 
 # Documento de Proyecto
 ## Indicadores del proyecto
