@@ -26,7 +26,7 @@
 | [Moscoso Bernal, Jaime](https://github.com/jaimemosber) | 62 | 31 | 296 | 10 | 8 | <ul><li>Importaciones de censo (JSON)</li><li>Importaciones de censo (CSV)</li><li>Diseño para las vistas de importaciones de censo de CSV y JSON</li></ul> |
 | [Muñoz Pérez, Enrique](https://github.com/enrmp) | 63 | 22 | 465 | 6 | 15 | <ul><li>Diseño de interfaz para visualizer</li><li>Diseño de interfaz para booth</li><li>Diseño de interfaz para crear censo</li><li>Diseño de mensajes para la creación de censo</li><li>Frontend dentro del módulo censo</li></ul> |
 | [Sánchez Mayorga, Alejandro](https://github.com/alexsm01) | 62 | 17 | 378 | 8 | 8 | <ul><li>Diseño del navbar</li><li>Diseño de agrupar censo</li><li>Diseño detalles de censo</li><li>Diseño de mensajes para detalles de censo y agrupar censos</li></ul> |
-| **TOTAL** | | | | | | | |
+| **TOTAL** |385|213|3380|46|53| | |
 
 ## Integración con otros equipos
 
