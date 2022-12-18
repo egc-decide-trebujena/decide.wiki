@@ -75,6 +75,152 @@ Además de trabajar en esos dos módulos, nos hemos encargado de realizar el doc
 
 ## Descripción del sistema
 
+En esta sección detallaremos el sistema que se ha desarrollado desde un punto
+de vista funcional y arquitectónico.
+En primer lugar, hay que mencionar que el proyecto mantiene la estructura
+original del proyecto original de decide. A lo largo del desarrollo del
+proyecto se han ido añadiendo incrementos funcionales a los distintos módulos
+por lo que el proyecto este compuesto. A continuación, detallaremos cuales han
+sido los incrementos funciones que se han desarrollado y a cuáles han sido sus
+dependencias y cuáles han sido sus dependencias con los otros módulos. Desatar
+que en estos documentos solo hablaremos de las funcionalidades que han sido
+desarrollado por qué equipo decide-part-trebujena-1.
+
+Comenzaremos por el módulo de autenticación. En este módulo han trabajado casi
+todos los componentes del equipo y se han desarrollado distintos incrementos
+funcionales.
+
+La primera funcionalidad que se añadió al proyecto consistió en un formulario
+de login para los usuarios iniciaran sesión desde el principio de la
+aplicación. Con el objetivo de mejorar la experiencia de usuario, se decidió
+implementar esta funcionalidad de manera que el usuario pudiera elegir si
+ingresar con credencial de autenticación su nombre de usuario o su correo,
+además de su contraseña. Para implementarlo, se cambió la configuración de
+autenticación que traía por defecto el sistema y se creó una nueva en la que en
+primer lugar se intentaba autentificar al usuario mediante su correo
+electrónico y si este con coincidía con las credenciales almacenadas en la base
+de datos, el usuario iniciaría sesión. En el caso contrario, se intenta
+autenticar por su nombre de usuario y si las credenciales coinciden con las
+almacenadas en la base de datos, el usuario iniciara sesión en el sistema. En
+el caso, contrario el usuario no existe en la base de datos y por tanto no se
+puede loguear o alguna de las credenciales que ha introducido no son válidas,
+en cuyo caso se le informará al usuario a través de un error en la interfaz.
+
+Seguidamente, se implementó la funcionalidad de registro de usuarios para poder
+dar de alta a nuevos usuarios. En ella, el usuario ingresa los datos con los
+que se quiere dar de alta y estos se almacenan, si cumplen con las
+restricciones de registro, en la base de datos del sistema. En el caso de no
+cumplirse los requisitos de registro se indica al usuario que campos del
+formulario de registro son los que se tienen que modificar para cumplir con
+estos requisitos.
+
+Ambas funcionalidades, eran requeridas por los otros subsistemas, entre ello,
+post-procesado, censo o visualización ya que para el desarrollo de estos
+módulos es necesario el inicio de sesión de los usuarios. Además, los
+encargados del módulo de diseño que rediseñara las vistas, estableciendo de
+esta forma otra dependencia con este módulo.
+
+También hay que mencionar que, para ambas funcionalidades, tanto al momento de
+iniciar sesión como de registrarse y ingresar en el sistema creamos un token y
+lo almacenamos en la base de datos. Este token es requerido por algunas de las
+funcionalidades que se han desarrollado en el módulo de post-procesado y de
+visualización, lo que establece una dependencia entre estas funcionalidades ya
+las desarrolladas en estos módulos mencionados.
+
+Por otro lado, hemos implementado una funcionalidad que nos permite poder
+iniciar sesión/registrarnos mediante la utilización de redes sociales o cuentas
+externas. Para implementar esta funcionalidad en primer lugar hemos cambiado la
+configuración de Django del sistema para que permitiese la autenticación de los
+usuarios mediante Oauth. Posteriormente, para cada social account instalábamos
+el paquete Oauth y añadimos las modificaciones necesarias en el archivo
+initial_data.json para configurar la base de datos para que almacene los datos
+del usuario de la social account tal y como se hace en sistema. Esta
+configuración incluye el nombre del proveedor, el nombre de la cuenta, … en
+general la estructura que nos permite loguearnos a través de estas social
+accounts. Además, hemos tenido que realizar una configuración externa para que
+el funcionamiento sea correcto.
+
+Además, otra de las funcionalidades que se han desarrollado ha consistido en la
+implementación de una funcionalidad de edición de usuario y otra de eliminación
+de usuario. En esta funcionalidad, hemos creado un formulario en el que
+cargamos los datos del usuario que esta logueado y en caso contrario nos
+muestra un botón que nos redireccionaría a la vista de login. El formulario nos
+permite editar los datos del usuario si cumplen los requisitos de edición de
+usuario. Entre algunas de los requisitos que se validan, hay que destacar que
+no se le permite al usuario cambiar su correo o usuario por alguno que ya
+exista en el sistema o que si el usuario ha sido logueado/registrado mediante
+alguna social account, no es posible que modifique su email.
+
+Otra de las funcionalidades que se han desarrollado, consiste en desarrollo de
+un API de usuarios. Dicha Api consta de cuatros endpoints distintos, uno para
+cada una de las operaciones que podemos realizar con los usuarios. Estas
+operaciones consisten en crear usuarios, editar los datos de un usuario
+existente, eliminar a los usuarios existentes en el sistema y poder iniciar
+sesión con los usuarios en el sistema.
+Con respecto la endponit de registro, hay que mencionar que se validan que se
+cumplen con las restricciones de registro, es decir, para cada uno de los
+campos de que se pasan en la petición se validad que son correcto. Cuando
+realizamos una llamada a este endpoint, en el caso de respuesta Http
+correspondiente a la petición. En el caso de que la respuesta a la petición
+fuera exitosa, además del código de respuesta positivio, se devuelve el usuario
+que ha sudo registrado en el sistema y un token proprio de ese usuario que será
+utilizado en posteriores funcionalidades.
+Para una petición con el endpoint de login, se le pasan las credenciales de un
+usuario, es decir, el nombre de usuario y la contraseña y se realiza la
+petición. En caso de que el usuario no exista en la base de datos del sistema,
+nos devolverá un código de error. Por el contrario, en caso de que la respuesta
+a la petición sea positiva se devuelve el token de ese usuario y la fecha de
+caducidad de este token.
+Para realizar una petición con el endpoint de edición de usuarios, en primer
+lugar, necesitamos que el token, que esta almacenado en la base de datos y que
+corresponde al del usuario que se desea elimina, debe de ir en la petición.
+Además, para esta edición los permitimos poder editar los campos de nombre de
+usuario y de apellidos. Para estos campos se comprueban las validaciones
+oportunas para que no existan conflictos de con los datos existentes en la base
+de datos. En el caso de una respuesta positiva nos devuelve el usuario
+modificado más el código de respuesta correcto y en caso de respuesta negativa
+nos devuelve el código de error correspondiente.
+Por último, con respecto al endpoint de borrado de usuarios, este requiere que
+en la petición le aportemos el token que corresponde con el usuario que se
+quiere eliminar del sistema, además del identificador del usuario en la propia
+uri de la petición. La respuesta de la petición corresponderá con el código de
+respuesta correspondiente a la petición.
+
+El otro modulo sobre el que nuestro equipo del proyecto ha estado trabajando ha
+sido el modulo de traducción. La idea consiste en que exista la opción de
+cambiar el idioma de la interfaz de la aplicación. Para llevar a cabo
+latraducción de todas las vistas que componen la aplicación, en primer lugar,
+debemos de asegurarnos de que cargamos la librería i18n en todas las vistas.
+Esta librería nos permitirá traducir las vistas de la aplicación. Una vez hecho
+esto, el siguiente paso sería seleccionar todo el texto estático que cargamos
+en las vitas hmtl y cambiarlo por la expresión {% trans “Texto estático” %},
+donde “Texto estático” se corresponde con el texto que se traducirá en las
+vistas seleccionando el idioma requerido. Una vez, establecido este formato en
+todo el texto que se pretende traducir, el siguiente paso consiste ejecutar el
+comando ./manage.py makemessages -l Idioma [es, en, de, fr]. Los idiomas para
+los que ofrecemos la traducción de la interfaz son español, inglés, alemán y
+francés, por lo que tendríamos que ejecutar este comando 4 veces, una por cada
+idioma. Cada vez que ejecutemos este comando este no creará o actualizará el
+directorio locale da cada uno de los módulos de la aplicación. Dentro de este
+directorio encontraremos 4 subdirectorios en los cque cad uno corresponde con
+uno de los idiomas que hemos establecido. Estas carpertas contienen un archivo
+.po. En cada uno de estos archivos es donde definiremos la traducción de los
+textos que hemos marcado en las vistas. Por último, ejecutamos el comando
+./manage.py compilemessages para confirmar las traducciones.
+El módulo de traducción ha tenido dependencia directa con los módulos de
+autenticación, censo, diseño, post-procesado y visualización ya que en todos
+ello se han desarrollado vistas que han pasado por el equipo del módulo de
+traducción para realizar esta funcionalidad.
+
+En resumen, se han desarrollado las siguientes funcionalidades:
+
+* Inicio de sesión de usuarios
+* Registro de usuarios
+* Edición de usuario
+* Eliminación de usuarios
+* Inicio de sesión mediante redes sociales: Google, GitHub, Discord, Linkedin y Facebook
+* Creación de una API de usuarios que nos permite registro, inicio de sesión, edición y borrado de usuarios
+* Traducción de todas las páginas del sistema al Español, Inglés, Alemán y Francés
 
 
 
