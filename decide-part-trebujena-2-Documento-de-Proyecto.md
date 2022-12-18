@@ -75,12 +75,12 @@ Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin
    * Importación y Exportación de Excel: Las importaciones se han realizado a través de un formulario de selección de documentos, mientras que las exportación se realizan a través de un botón.
 
 * Diseño para el subsistema de Visualización de Resultados: De igual forma que en el apartado anterior, se ha creado una página principal para la gestión de la visualización de resultados. En esta página, si se tiene el rol de administración, se podrá acceder a las siguientes vistas:
-   * Panel de Control Global: Es el panel que controla todos los resultados de la aplicación. Se ha realizado un diseño responsivo a través de tablas, y se ha hecho uso de bootstrap y vue para hacer un diseño más amigable al administrador. Recoge todos los datos extraidos y procesados por decide-part-trebujena-3.
+   * Panel de Control Global: Es el panel que controla todos los resultados de la aplicación. Se ha realizado un diseño responsivo a través de tablas, y se ha hecho uso de bootstrap y vue para hacer un diseño más amigable al administrador. Recoge todos los datos extraídos y procesados por decide-part-trebujena-3.
    * Botón Descargar Estadísticas: Para descargar un documento con las estadísticas del panel global
    * Botón acceso al Bot de Telegram: Botón para acceder al bot de estadísticas creado por decide-part-trebujena-3
 
    En caso de que el usuario no sea administrador, tendrá acceso a la vista de paneles individuales, que ofrece una perspectiva muy visual de los datos para una votación concreta.
-* Diseño para el subsistema Cabina de Votación:
+* Diseño para el subsistema Cabina de Votación: Se ha creado una vista para las votaciones de los usuarios, cuyo diseño case con lo planteado en el resto del sistema y que permita los distintos tipos de votaciones elaboradas por decide-part-trebujena-3. 
 * Diseño para el subsistema Autenticación: Se ha trabajado conjuntamente con decide-part-trebujena-1 para el diseño del inicio de sesión, del registro y del perfil de un usuario. Se ha realizado a través de formularios haciendo uso de la librería Bootstrap y sus iconos. Permite un uso mucho más rápido y amigable con un usuario desconocedor de decide, sustituyendo su login genérico por uno mucho más apropiado con el proyecto planteado.
 
 
