@@ -1,5 +1,3 @@
-# Metodología de desarrollo
-
 ## Introducción
 
 En este documento se detallarán las diferentes metodologías a seguir por parte
