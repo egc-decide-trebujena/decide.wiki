@@ -24,7 +24,7 @@
 | [Campos Gil, Antonio](https://github.com/AntoCampos12) | HH | CC | LoC | TT | II |  Descripción breve  |
 | [Martínez Fernández, Gonzalo](https://github.com/gonmarfer2) | 70 | CC | LoC | 9 | 10 | <ul><li>Grupos en censos (modelo)</li><li>Workflows de GitHub Actions</li><li>Diseño a nivel de proceso</li><li>Diseño de página de inicio, login y registro</li><li>Test de carga</li></ul>|
 | [Moscoso Bernal, Jaime](https://github.com/jaimemosber) | HH | CC | LoC | TT | II | Descripción breve |
-| [Muñoz Pérez, Enrique](https://github.com/enrmp) | HH | CC | LoC | TT | II | Descripción breve |
+| [Muñoz Pérez, Enrique](https://github.com/enrmp) | 36 | 22 | 465 | 6 | 15 | <ul><li>Diseño de interfaz para visualizer</li><li>Diseño de interfaz para booth</li><li>Diseño de interfaz para crear censo</li><li>Diseño de mensajes para la creación de censo</li><li>Frontend dentro del módulo censo</li></ul> |
 | [Sánchez Mayorga, Alejandro](https://github.com/alexsm01) | HH | CC | LoC | TT | II | Descripción breve |
 | **TOTAL** | | | | | | | |
 
