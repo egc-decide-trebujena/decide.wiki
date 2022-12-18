@@ -38,6 +38,29 @@
     -En lo que se refiere a las vistas todas las creadas tuvieron que ser modificadas por diseño para que cumpliese los principios de usabilidad y accesibilidad.
      
 ## Resumen ejecutivo
+A continuación se tratarán todos los apartados para repasar el desarrollo de nuestro proyecto.
+
+En cuanto a nuestro sistema de desarrollo, hemos utilizado el framework Django para poder realizar cambios sobre el proyecto Decide. Este proyecto cuenta con varios módulos que realizan en conjunto las funciones que permiten la creación de votaciones, y votación de forma anónima en ellas.
+Los cambios en los que se ha centrado nuestro subgrupo engloban los módulos de postprocesado y visualización, permitiendo la creación de nuevos tipos de votaciones así como poder mostrar nuevas estadísticas de votaciones, incluyendo las nuevas.
+Todos estos cambios serán tratados en el apartado **Descripción del sistema**
+
+También hablaremos del **Proceso de desarrollo**, en este apartado se tratan todas las herramientas utilizadas para el desarrollo de los cambios en Decide, se enumeran las herramientas de elaboración de código, comunicación, gestión del cambio y despliegue.
+A continuación se cita de forma enumerada todos los pasos desde que se crea una incidencia hasta que se resuelve, poniendo el ejemplo de dos incrementos distintos.
+
+A continuación, en  **Entorno de desarrollo**, se trata todo el proceso necesario para instalar y desplegar la aplicación, así como las herramientas que cada miembro del grupo ha utilizado para editar código fuente.
+En cuanto a la instalación y preparación de la aplicación se tratan los siguientes pasos:
+
+1. Creación de entorno virtual Python.
+2. Creación y configuración de la base de datos Postgres.
+3. Configuración de local_settings.py.
+4. Instalación de dependencias y procedimientos de Django.
+
+Finalmente se discute un problema que se ha tenido a la hora de desarrollar una nueva aplicación Django, dashboard.
+
+En el apartado **Ejercicio de propuesta de cambio**, se describe de forma detallada cómo se debería implementar una nueva funcionalidad que se deseara añadir a Decide, para ello se hace uso de comandos y formas exactas de desarrollarla.
+Este ejercicio sirve para probar el proceso evolutivo y de gestión del cambio de nuestro grupo.
+
+Por último, en el apartado **Conclusiones y trabajo futuro**, se citan las conclusiones obtenidas por los miembros de nuestro subgrupo así como sugerencias de cambios futuros que podrían hacer los próximos alumnos de la asignatura.
 
 
 
