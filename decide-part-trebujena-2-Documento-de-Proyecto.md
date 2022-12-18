@@ -205,3 +205,11 @@ Quizás la mayor diferencia radica en el editor de código usado, entre los que 
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
+
+Tras haber cursado la asignatura, el haber realizado este proyecto nos ha enseñado cómo se trabajaría en un proyecto real. El aspecto más importante de ello ha sido aprender a integrarnos con otros equipos que estuviesen trabajando en el mismo proyecto, lo que suponía que para algunos incrementos funcionales que estaban implementando un equipo, podrían requerir la funcionalidad de otro equipo del proyecto, ya que cada uno de estos equipos estaba centrado en un módulo del proyecto Decide. 
+A pesar de la inexperiencia que teníamos en ese aspecto los integrantes del grupo, la debida cooperación de los diferentes equipos permitió poder trabajar con la suficiente fluidez una vez aprendimos a gestionar las integraciones.
+Como mejoras para el futuro se propone:
+
+* Ampliar la funcionalidad de exportación de censos: Se propone que en el módulo de diseño de censos, se implemente la funcionalidad de poder exportar censos a archivos .json y a archivos .csv, de manera parecida a la funcionalidad ya implementada de exportar censos a un archivo Excel.
+* Votaciones autónomas: Se propone que una vez todo el censo haya votado en una votación, la votación se cierre de manera autónoma sin que un administrador tenga que cerrarla manualmente.
+* Votaciones globales: Se propone que exista la posibilidad de que se pueda crear una votación en la que no tenga por qué tener un censo cerrado, existiendo la posibilidad de que cualquier persona pueda participar en la votación.
