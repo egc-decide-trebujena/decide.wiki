@@ -15,11 +15,11 @@ Diario de Equipo
 
 ## Resumen de total de reuniones empleadas en el equipo
 
-* Total de reuniones: 6
+* Total de reuniones: 7
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 6
+* Total de reuniones virtuales: 7
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 9h
+* Total de tiempo empleado en reuniones virtuales: 14h
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
 ### Acta 2022-01 
@@ -130,6 +130,7 @@ Diario de Equipo
         * Luego traemos de develop a diseño y continuamos.
     * Acuerdo 2022-05-04: Integración continua:
         * Gonzalo se encarga de redactar un GitHub Actions: Creará 2 ramas, una para probar y otra para subir a develop.
+
 ### Acta 2022-06
 * Asistentes:
     * Todo decide-part-trebujena-1
@@ -151,3 +152,15 @@ Diario de Equipo
 * Acuerdos tomados:
     * Acuerdo 2022-06-01: Rama milestone y posterior merge a develop y a otros módulos.
     * Acuerdo 2022-06-02: Despliegue de contenedor Docker.
+
+### Acta 2022-07
+* Asistentes:
+    * Conde Marrón, Ana
+    * Espinosa Rodríguez, Mario
+    * Padilla Tabuenza, Manuel Jesús
+    * Reyes López, Marta
+    * Terroba Orozco, Javier
+* Resumen: Se realiza la tarea de redactar el documento de proyecto y la presentación para el Milestone 3.
+* Acuerdos tomados:
+    * Acuerdo 2022-07-01: Se termina de redactar el documento de proyecto.
+    * Acuerdo 2022-07-02: Se realiza la presentación junto con el vídeo que se debe entregar.
