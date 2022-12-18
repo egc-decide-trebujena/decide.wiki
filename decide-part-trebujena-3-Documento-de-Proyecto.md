@@ -173,9 +173,24 @@ En cuanto a problemas a destacar, comentamos que al implementar dashboard ya que
 ## Ejercicio de propuesta de cambio
 
 El cambio que se va a proponer será cambiar la forma en la que se muestran los datos estadísticos en la vista individualizada de dashboad. En primer lugar tendremos que cambiar el tipo de gráfico que vamos a representar. En la imagen que se introduce a continuación, se marca con un cuadro en rojo como estaba el código javascript para mostrar un gráfico de barras y en el recuadro verde la modificación que habrá que introducir para mostrar un diagrama de sectores.Estos cambios deberán introducirse en el fichero que se encuentra en la siguiente ruta: [decide](https://github.com/egc-decide-trebujena/decide/tree/develop)/[decide](https://github.com/egc-decide-trebujena/decide/tree/develop/decide)/[dashboard](https://github.com/egc-decide-trebujena/decide/tree/develop/decide/dashboard)/[templates](https://github.com/egc-decide-trebujena/decide/tree/develop/decide/dashboard/templates)/dashboard_with_pv.html.
-![Cambio a introducir](https://ibb.co/wNVzGBS)
-Una vez hecho esto habrá que comprobar si alguno de los tests se ha roto y en caso de que no se podrá proceder
 
+
+![](https://cdn.discordapp.com/attachments/1031121347469901890/1054023223668396093/image.png)
+
+
+
+![](https://cdn.discordapp.com/attachments/1031121347469901890/1054023432297250867/image.png)
+
+A continuación, veremos como lo que ha cambiado en la vista, en primero lugar la vista antes del cambio y en segundo lugar tras el cambio:
+
+
+![](https://cdn.discordapp.com/attachments/1031121347469901890/1054022285687791637/image.png)
+
+
+![](https://cdn.discordapp.com/attachments/1031121347469901890/1054022810567180368/image.png)
+
+
+Una vez hecho esto habrá que comprobar si alguno de los tests se ha roto y en caso de que no se podrá proceder.
 
 
 
