@@ -69,6 +69,11 @@ Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin
 * Reutilización de Censos: Se otorga la posibilidad de reutilizar un censo ya establecido. Para ello, simplemente se debe saber la votación origen de ese censo y la votación a la que se quiere exportar.
 * Diseño para el subsistema de Censos: Para el diseño de este subsistema, se han creado una página principal para censos, donde se podrá gestionar todas las funcionalidades de la misma. Si el usuario registrado es administrador, podrá:
    * Crear un Censo: Se ha modificado la vista para añadir el censo a partir del nombre de usuario, en vez de usar su id como ocurre en el panel de administración.
+   * Detalles de Censo: Una tabla que muestra de una manera más visual los censos del sistema y permite gestionarlos (eliminar, reutilizar y agrupar).
+   * Agrupar Censo: Es la vista para la funcionalidad explicada anteriormente. A través de una tabla con checkboxs, se permite la agrupación o separación de grupos de censos.
+   * Reutilización de Censos: Permite a través de un formulario la funcionalidad de reutilización explicada anteriormente.
+   * Importación y Exportación de Excel: Las importaciones se han realizado a través de un formulario de selección de documentos, mientras que las exportación se realizan a través de un botón.
+
 * Diseño para el subsistema de Visualización de Resultados:
 * Diseño para el subsistema Cabina de Votación:
 * Diseño para el subsistema Autenticación:
