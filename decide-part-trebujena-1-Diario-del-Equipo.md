@@ -22,6 +22,20 @@
 
 </div>
 
+## Incidencias resueltas
+
+### Cambrón Tocados, Vicente
+He resuelto las siguientes incidencias del registro de incidencias:
+* R-001: la solución aplicada fue añadir una relación OneToOne a una nueva tabla que contenía el género.
+* R-004: se ha añadido un @login_required() redireccionando correctamente antes y después del login.
+* R-008: se crea un token tras el login con social accounts.
+* R-009: se ha implementado nuevas validaciones para el registro.
+* R-010: se puede editar un usuario haciendo uso del token.
+* R-011: se puede eliminar usuarios haciendo uso del token.
+* R-012: se corrigieron unos tests que necesitaban login obligatorio.
+* R-013: se aplicó una solución inicial al problema de creación de género.
+
+
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2022-01
 
