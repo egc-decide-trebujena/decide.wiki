@@ -74,27 +74,38 @@ Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin
 
 ## Visión global del proceso de desarrollo
 Lo primero que se hizo para abordar el proyecto fue decidir qué módulos se diseñarían, esto se hizo en conjunto con el resto de grupos pues los módulos a elegir no se podían repetir. Se decidió optar por Visualización y Post-procesado. Para llevar a cabo este proyecto se han utlizado las siguientes herramientas:
-   -Clockify: para el control de las horas de trabajo de los distinto miembros del proyecto.
-   -Selenium: para la creación de test de vista.
-   -Telegram: para comunicarnos con el bot creado.
-   -VisualStudio: para el desarrollo del código.
-   -PyCharm: para el desarrollo del código.
-   -Discord: para las comunicaciones y las reuniones entre los subgrupos y decide-part-trebujena.
-   -Drive: para la creación de documentos como el acta fundacional.
-   -Whats's app: para comunicaciones de urgencia.
-   -GitHub: para la gestión de códigos y documentación del sistema.
-   -GitHub actions: para hacer posible la integración contínua por medio de los workflows.
-   -Docker: para el despliegue en contenedor de la aplicación.
-   -Vagrant: para el despliegue en máquinas virtuales.
-   -Doddle: para buscar la fecha idónea en la que realizar las reuniones potenciando que asistan el mayor número de personas.
-   -Chromium: como webdriver para los test de selenium.
-   -Github projects: para la creación del tablero Kanban para tener organizadas las issues siguiendo un ciclo.
+   - **Clockify**: para el control de las horas de trabajo de los distinto miembros del proyecto.
+   - **Selenium**: para la creación de test de vista.
+   -** Telegram**: para comunicarnos con el bot creado.
+   - **VisualStudio**: para el desarrollo del código.
+   - **PyCharm**: para el desarrollo del código.
+   - **Discord**: para las comunicaciones y las reuniones entre los subgrupos y decide-part-trebujena.
+   - **Drive**: para la creación de documentos como el acta fundacional.
+   - **Whats's app**: para comunicaciones de urgencia.
+   - **GitHub**: para la gestión de códigos y documentación del sistema.
+   - **GitHub actions**: para hacer posible la integración contínua por medio de los workflows.
+   - **Docker**: para el despliegue en contenedor de la aplicación.
+   - **Vagrant**: para el despliegue en máquinas virtuales.
+   - **Doddle**: para buscar la fecha idónea en la que realizar las reuniones potenciando que asistan el mayor número de personas.
+   - **Chromium**: como webdriver para los test de selenium.
+   - **Github projects**: para la creación del tablero Kanban para tener organizadas las issues siguiendo un ciclo.
 A continuación, se explicará como introducir un cambio en decide que englobe los módulos desarrollados. El proceso que se debería seguir es:
-   *Inscribir la tarea en el tablero de github project en la columna New ya sea debido a que el grupo quiere introducir una funcionalidad nueva o que un grupo nos ha inscrito una incidencia.
-   *Seguidamente, se asigna la tarea a alguno de los miembros del grupo, si es de Visualización se asignaría a Javier Terroba Orozco, Marta Reyes López o Ana Conde Marrón y si es de Post-procesado a Manuel Jesús Padilla Tabuenca, José Carlos Ortiz Guitiérrez o Mario Espinosa Rodríguez. Una vez asignada pasa a la columna de Backlog.
-   *Cuando la tarea vaya a ser abordada en un periodo cercano de tiempo se pasa a la columna de Ready.
-   *Cuando se vaya a comenzar a desarrollar la tarea se pasa a la columna de In Progress.
-         -Pongamos por caso que se quiere añadir un nuevo tipo de recuento. Lo primero que se deberá hacer es modificar el modelo de voting para meter un nuevo tipo de pregunta, tras esto será necesario manejar el tipo de pregunta en el módulo de postprocesado y se meten los algoritmos necesarios. Con los algoritmos necesarios se engloba a todas esas operaciones que se deben hacer con el voto para que se adpate al tipo de recuento esperado. Dependiendo del tipo de recuento podrá ser necesario cambiar la cabina de votación como tuvo que hacer uno de los integrantes de Post-Procesado al crear el recuento Borda. Para este tipo de recuento había que ordenar las opciones por tanto ya no valía con devolver una sólo respuesta. Una vez implementada completamente la funcionalidad será necesario elaborar los tests pertinentes siempre siguiendo la estrategia de test que tienen como objetivo conseguir el mayor coverage. Este cambio deberá de ser comunicado al grupo de visualización pues al introducir un nuevo tipo de votación puede afectar a cómo se mostrarán las estadísticas bien porque la forma de recuento ha cambiad por ejemplo en en caso de la votación D'hondt habría que hacer un recuento por escaños que no se hará igual que el recuento borda que da más importancia a las opciones escogidas primero que a las últimas. El cambio ya está listo para ser subido al módulo de Post-Pocesado y como las funcionalidades ya están probadas se podría subir a develop. Como ya estaría en el módulo de Post-procesado los integrantes de Visualización ya podrían tomar estos cambios e introduciros en su módulo lo que podría deriva a ciertos conflictos que tendrán que ser solucionados.
+   1. Inscribir la tarea en el tablero de github project en la columna New ya sea debido a que el grupo quiere introducir una funcionalidad nueva o que un grupo nos ha inscrito una incidencia.
+   2. Seguidamente, se asigna la tarea a alguno de los miembros del grupo, si es de Visualización se asignaría a Javier Terroba Orozco, Marta Reyes López o Ana Conde Marrón y si es de Post-procesado a Manuel Jesús Padilla Tabuenca, José Carlos Ortiz Guitiérrez o Mario Espinosa Rodríguez. Una vez asignada pasa a la columna de Backlog.
+   3. Cuando la tarea vaya a ser abordada en un periodo cercano de tiempo se pasa a la columna de Ready.
+   4. Cuando se vaya a comenzar a desarrollar la tarea se pasa a la columna de In Progress.
+
+
+> Pongamos por caso que se quiere añadir un nuevo tipo de recuento (módulo de Post-Procesado). Lo primero que se deberá hacer es modificar el modelo de voting para meter un nuevo tipo de pregunta, tras esto será necesario manejar el tipo de pregunta en el módulo de postprocesado y se meten los algoritmos necesarios. Con los algoritmos necesarios se engloba a todas esas operaciones que se deben hacer con el voto para que se adpate al tipo de recuento esperado. Dependiendo del tipo de recuento podrá ser necesario cambiar la cabina de votación como tuvo que hacer uno de los integrantes de Post-Procesado al crear el recuento Borda. Para este tipo de recuento había que ordenar las opciones por tanto ya no valía con devolver una sólo respuesta. Una vez implementada completamente la funcionalidad será necesario elaborar los tests pertinentes siempre siguiendo la estrategia de test que tienen como objetivo conseguir el mayor coverage. Este cambio deberá de ser comunicado al grupo de visualización pues al introducir un nuevo tipo de votación puede afectar a cómo se mostrarán las estadísticas bien porque la forma de recuento ha cambiad por ejemplo en en caso de la votación D'hondt habría que hacer un recuento por escaños que no se hará igual que el recuento borda que da más importancia a las opciones escogidas primero que a las últimas. El cambio ya está listo para ser subido al módulo de Post-Pocesado y como las funcionalidades ya están probadas se podría subir a develop. Como ya estaría en el módulo de Post-procesado los integrantes de Visualización ya podrían tomar estos cambios e introduciros en su módulo lo que podría deriva a ciertos conflictos que tendrán que ser solucionados. Al subir a develop se habrían ejecutado el actions y si todo ha ido bien y han pasado todos los tests, se habrá generado el informe de codacy. Si todo marcha bien en el actions quiere decir que el commit ha pasado todos los controles necesarios para poder ser mergeado con main y por tanto estará preparado para la posterior puesta en producción. También necesario configurar Docker de forma que los cambios introducidos tengan la misma performance que cuando se desplegaba en local.
+
+> Por otro lado, expondremos ahora como introducir un cambio en visualización. Un cambio que podría valorarse sería añadir una nueva estadística en el dashboard. Lo primer oque hay que comprobar es el origen de los datos a cambiar pues puede provenir de posprocesado o podría venir de cualquier otro módulo. Una vez identificado en la vista de dashboard se recogerían los datos, en función de cómo se quieran representar se almacenarán de una forma u otra en el contexto.
+Formas de representar:
+* En caso de ser una **gráfica**: habrá que añadir al contexto por separado los valores que tendrá y las etiquetas.
+* En caso de ser un **campo de texto**: se pueden hacer varias cosas:
+1. En algunas ocasiones se han añadido directamente los campos de texto tal y como se iban a mostrar más adelante en la visualización (dashboard).
+2. En otras ocasiones se ha pasado un valor y en función de este se genera una frase distinta en la dashboard.
+* En algunas **ocasiones** puntuales: se 
+
 
         
 
@@ -103,3 +114,5 @@ A continuación, se explicará como introducir un cambio en decide que englobe l
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
+
+
