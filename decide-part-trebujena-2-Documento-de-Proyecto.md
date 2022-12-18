@@ -63,7 +63,17 @@ La aplicación está desarrollada en el framework Django 2.0, haciendo uso de la
 * Plantilla: la plantilla es un archivo que contiene la estructura de la interfaz de usuario de la aplicación. Se utiliza para separar la lógica de la aplicación de la presentación de la misma, lo que permite que diferentes vistas compartan la misma plantilla y solo cambien la información específica que se muestra. En decide-part-trebujena, se ha hecho uso del framework BootstrapVue para la construcción de plantillas responsivas y adaptables a los formatos contemplados en las nuevas tecnologías.
 
 Como se comentó al inicio del apartado, este proyecto usa decide como base. Sin embargo, se han realizado una serie de cambios para ampliar el alcance del mismo, y tener un sistema mucho más completo en la mayoría de sus apartados. Este documento se centrará en aquellos cambios realizados por el subgrupo decide-part-trebujena-2:
-*  Importación y Exportación de Censos: Se ha añadido la capacidad de poder incluir y extraer la información acerca del censo contenido en la aplicación. Para ello, se ha hecho uso de la librería [django-import-export](https://github.com/django-import-export/django-import-export), que permite el uso de varios formatos para dicho proceso. Sin embargo, y como se verá en el apartado de diseño, se ha planteado el proyecto de manera que un usuario administrador pase lo menos posible por el panel de administración por defecto, lo que choca con el propósito de esta librería. Por tanto, también se han realizado importaciones de censo en formatos excel, csv y json de forma manual, haciendo uso de la librería pandas. En cuanto a la exportación, se ha incluido el formato excel como única salida.
+* Importación y Exportación de Censos: Se ha añadido la capacidad de poder incluir y extraer la información acerca del censo contenido en la aplicación. Para ello, se ha hecho uso de la librería [django-import-export](https://github.com/django-import-export/django-import-export), que permite el uso de varios formatos para dicho proceso. Sin embargo, y como se verá en el apartado de diseño, se ha planteado el proyecto de manera que un usuario administrador pase lo menos posible por el panel de administración por defecto, lo que choca con el propósito de esta librería. Por tanto, también se han realizado importaciones de censo en formatos excel, csv y json de forma manual, haciendo uso de la librería pandas. En cuanto a la exportación, se ha incluido el formato excel como única salida.
+
+* Grupos de Censos:
+* Reutilización de Censos:
+* Diseño para subsistema de Censos:
+* Diseño para el subsistema de Visualización de Resultados:
+* Diseño para el subsistema Cabina de Votación:
+* Diseño para el subsistema Autenticación:
+
+
+* Actions para Github:
 
 ## Visión global del proceso de desarrollo
 
