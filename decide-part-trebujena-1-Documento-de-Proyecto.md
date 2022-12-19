@@ -20,7 +20,7 @@
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -- | :--: | :--: | :--: | :--: | :--: | -- |
 | [Cambron Tocados, Vicente](https://github.com/vicato2000) | 60h 01min | 30 | 511 | 8 | 19 |<ul><li>API Rest para usuarios</li><li>Traducción de páginas</li></u>|
-| [Cavero López, Francisco Javier](https://github.com/javiercavlop) | 83h 19min | 58 | 1838 | 23 | 18 | <ul><li>Algo</li></u> |
+| [Cavero López, Francisco Javier](https://github.com/javiercavlop) | 83h 19min | 58 | 1838 | 23 | 18 | <ul><li>Oauth</li><li>Social Accounts</li><li>Loaddata</li><li>Traducción</li></u> |
 | [García Marín, José Luis](https://github.com/josgarmar31) | 68h 59min | 39 | 1123 | 14 | 15 | <ul><li>Algo</li></u>|
 | [García Fernández, Alejandro](https://github.com/Alex-GF) | 72h 47min | 50 | 2724 | 40 | 15 | <ul><li>Algo</li></u> |
 | [Domínguez Garoz, Irene Xiang](https://github.com/irenedguez) | 60h | 23 | 1160 | 30 | 8 | <ul><li>Algo</li></u> |
