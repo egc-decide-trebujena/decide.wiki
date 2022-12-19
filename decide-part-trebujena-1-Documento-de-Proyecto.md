@@ -588,13 +588,35 @@ fácilmente adaptables a ambos sistemas.
 ## Ejercicio de propuesta de cambio
 
 Supongamos que queremos dejar implementado nuestro propio inicio de sesión/registro mediante social accounts para poder homogeneizar el diseño y traducir las vistas. Para ello, nosotros, al ser los encargados del módulo de autenticación crearíamos una issue en el tablero de GitHub en la columna New y la trasladamos a Backlog y de ahí a la columna In Progress (siempre y cuando no tengamos más tareas en desarrollo).
+
 En este ejemplo nuestra tarea requeriría crear una rama feature/XXX desde module/autenticacion. En esta rama nosotros nos encaragaríamos de realizar una vista HTML básica en la que funcionase el logueo por redes sociales mediante OAuth con la misma seguridad con la que lo tenemos implementado actualmente. Para ello estudiaríamos la forma en la que el módulo allauth trabaja para poder imitarlo/replicarlo sin consecuencias ni vulnerabilidades. Hecho eso realizaríamos los tests de la funcionalidad para asegurarnos que todo está correcto (este paso puede omitirse en este momento del proceso siempre y cuando los tests se realicen sobre el módulo de autenticación antes de que entre en producción).
+
 Ahora se abriría un pull request desde la rama actual a module/autenticacion. Cuando obtenga una review positiva se fusionará. La tarea debe haberse pasado a In Review. Tras la fusión se cerrará la issue.
+
 Ahora es el turno del grupo 2 (encargados del diseño) de traerse el módulo de autenticación a la rama module/diseño para darle CSS al archivo HTML. El proceso sería el mismo pero cambiando el module/autenticacion por module/diseño. Tras terminar, sería el grupo 1 (otra vez) de continuar con la tarea, en este caso se lo traería al modulo de traducción. El proceso se repetiría, ahora sobre module/traduccion.
+
 Cuando todas las funcionalidades y tests de ese módulo se han terminado, se fusiona dicho módulo con develop (2 aprobaciones necesarias) produciendo una release (minor). Cuando todos los módulos están fusionados se fusiona develop con main (3 aprobaciones necesarias, una de cada equipo) produciendo una release (versión pública).
+
 Si hubiese algún fallo en producción (por ejemplo cambia la configuración del paquete) se crearía una rama tal que hotfix/YYY por el equipo que lo detectase y se solucionaría lo antes posible.
+
 Si quedasen dudas sobre como funcionaría algo del proceso, en la metodología está desarrollado y detallado cada uno de los puntos que aparecen en el ejemplo.
 
+Para ejecutar el proyecto durante la realización de las issues se usarán las instrucciones de despliegue local que aparecen en el apartado de Entorno de desarrollo. En el caso de que se vayan a subir los cambios a GitHub se ejecutarán los siguientes comandos:
+'''
+git add .
+git commit #(se rellena siguiendo la plantilla)
+git push
+'''
+
+Para fusionar ramas se puede usar el editor web de GitHub o lanzar los siguientes comandos:
+'''
+git checkout rama_en_la_que_quiero_fusionar #(destino)
+git pull
+git checkout rama_que_quiero_fusionar #(origen)
+git merge rama_en_la_que_quiero_fusionar
+'''
+
+Se resolverían los conflictos y se subiría esos cambios siguiendo los comandos que se han definido arriba para subir los cambios durante el desarrollo de las tareas de las issues.
 
 ## Conclusiones y trabajo futuro
 Durante este proyecto hemos podido, por primera vez, trabajar en un equipo de grandes dimensiones lo que ha supuesto un gran reto para nosotros pues, aún estando divididos en subequipos y organizados (con un coordinador por subequipo), hemos sido consciente de la importancia de una comunicación continua entre todos los miembros del proyecto y no centrarnos solo en nuestro módulo y tareas. Así, hemos conocido cómo es integrarse con otros equipos, a veces desconocidos, y estar dependiendo unos de otros para poder acabar los objetivos y alcance marcado. También, hemos aprendido la importancia de tener un coordinador, encargado de ser el responsable de comunicarse con el resto de compañeros y estando presentes en todas las reuniones que se hacían de integració. Esto ha hecho que el subequipo al completo haya estado en todo momento alerta de lo que pasaba en el resto de subgrupos.
