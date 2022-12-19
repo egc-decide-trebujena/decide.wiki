@@ -48,6 +48,16 @@ He resuelto las siguientes incidencias del registro de incidencias:
 * General: traducción dashboard_with_pv.html
 * General: traducción main page_dashboard.html
 
+### Domínguez Garoz, Irene Xiang
+He resuelto las siguientes incidencias del registro de incidencias:
+* General: traducción base.html
+* General: traducción booth.html
+* General: traducción export.html
+* General: traducción csv.html
+* General: traducción json.html
+* General: traducción visualizer.html
+* General: traducción hello.html
+
 ### García Fernández, Alejandro
 He resuelto las siguientes incidencias del registro de incidencias:
 * General: traducción signup.html
