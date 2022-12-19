@@ -35,6 +35,27 @@ He resuelto las siguientes incidencias del registro de incidencias:
 * R-012: se corrigieron unos tests que necesitaban login obligatorio.
 * R-013: se aplicó una solución inicial al problema de creación de género.
 
+### Cavero López, Francisco Javier
+He resuelto las siguientes incidencias del registro de incidencias:
+* General: despliegue con Docker.
+* R-006: se arregló el views.py.
+* R-007: se desplegó en Vagrant.
+* R-015: se ha actualizado el despligue Docker.
+* R-016: se ha explicado como realizar el inicio de sesión.
+* R-021: se añadieron la traducción de los mensajes de error que faltaban.
+* General: traducción dashboard.html
+* General: traducción dashboard_with_pv.html
+* General: traducción main page_dashboard.html
+
+### García Fernández, Alejandro
+He resuelto las siguientes incidencias del registro de incidencias:
+* General: traducción signup.html
+* General: traducción signan.html
+* General: traducción main page_dashboard.html
+* General: traducción main page_dashboard.html
+* General: traducción main page_dashboard.html
+* General: traducción main page_dashboard.html
+* General: traducción main page_dashboard.html
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2022-01
