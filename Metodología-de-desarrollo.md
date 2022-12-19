@@ -183,4 +183,4 @@ se pone a 0. Cuando una versión menor se incrementa (Y), la versión de
 parches (Z) se pone a 0.
 
 La versión se indicará creando una etiqueta de tipo tag con el número de la
-versión cada vez que se actualice la rama “_main_”.
+versión cada vez que se actualice las ramas “_main_” o “_develop_”.
