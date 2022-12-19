@@ -27,7 +27,9 @@
 | **TOTAL** | 346h 9min | 200 | 7356 | 115 | 75 | |
 
 ## Integración con otros equipos
-
+Se ha integrado con dos equipos:
+* decide-part-trebujena-2: se han encargado de los módulos de diseño y censo. Se ha integrado con nosotros de forma que las vistas que realizábamos para autenticación, ellos las rediseñaban y nosotros las traducíamos. También se han encargado de realizar el workflow para la integración de GitHub Actions en nuestro repositorio. La mayoría de las incidencias generales las tenemos con este equipo.
+* decide-part-trebujena-3: se han encargado de los módulos de postprocesado y visualización. Se han integrado con nosotros de forma que las vistas que realizaban y que el grupo 2 rediseñaba. También hay que destacar que la mayoría de las incidencias específicas relacionadas con autenticación nos la ha abierto este grupo puesto que autenticación es un módulo muy necesitado para las votaciones.
 
      
 ## Resumen ejecutivo
@@ -616,7 +618,7 @@ git checkout rama_que_quiero_fusionar #(origen)
 git merge rama_en_la_que_quiero_fusionar
 ```
 
-Se resolverían los conflictos y se subiría esos cambios siguiendo los comandos que se han definido arriba para subir los cambios durante el desarrollo de las tareas de las issues.
+Se resolverían los conflictos y se subiría esos cambios siguiendo los comandos que se han definido más arriba para subir los cambios durante el desarrollo de las tareas de las issues.
 
 ## Conclusiones y trabajo futuro
 Durante este proyecto hemos podido, por primera vez, trabajar en un equipo de grandes dimensiones lo que ha supuesto un gran reto para nosotros pues, aún estando divididos en subequipos y organizados (con un coordinador por subequipo), hemos sido consciente de la importancia de una comunicación continua entre todos los miembros del proyecto y no centrarnos solo en nuestro módulo y tareas. Así, hemos conocido cómo es integrarse con otros equipos, a veces desconocidos, y estar dependiendo unos de otros para poder acabar los objetivos y alcance marcado. También, hemos aprendido la importancia de tener un coordinador, encargado de ser el responsable de comunicarse con el resto de compañeros y estando presentes en todas las reuniones que se hacían de integració. Esto ha hecho que el subequipo al completo haya estado en todo momento alerta de lo que pasaba en el resto de subgrupos.
