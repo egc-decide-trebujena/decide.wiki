@@ -451,7 +451,8 @@ versión cada vez que se actualice las ramas “_main_” o “_develop_”.
 Para la gestión de incidencias se distinguen dos tipos diferenciados de incidencias:
 * Incidencias generales: son aquellas que fueron consideradas a la hora de realizar el
   diagrama de dependencias y que por tanto se conocía cuando iban a surgir, quién las
-  tenía que modificar y cuándo y dónde hacerlo.
+  tenía que modificar y cuándo y dónde hacerlo. No tienen porque aparecer en el registro
+ de incidencias.
 * Incidencias específicas: son aquellas que surgen durante el desarrollo del proyecto.
   Cada equipo usará el Registro de incidencias propio para autoasignarse incidencias 
   o que otros grupos se las asignen.
