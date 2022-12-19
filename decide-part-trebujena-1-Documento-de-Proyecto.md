@@ -27,7 +27,7 @@
 | **TOTAL** | 346h 9min | 200 | 7356 | 115 | 75 | |
 
 ## Integración con otros equipos
-Se ha integrado con dos equipos:
+Nos hemos integrado con dos equipos:
 * decide-part-trebujena-2: se han encargado de los módulos de diseño y censo. Se ha integrado con nosotros de forma que las vistas que realizábamos para autenticación, ellos las rediseñaban y nosotros las traducíamos. También se han encargado de realizar el workflow para la integración de GitHub Actions en nuestro repositorio. La mayoría de las incidencias generales las tenemos con este equipo.
 * decide-part-trebujena-3: se han encargado de los módulos de postprocesado y visualización. Se han integrado con nosotros de forma que las vistas que realizaban y que el grupo 2 rediseñaba. También hay que destacar que la mayoría de las incidencias específicas relacionadas con autenticación nos la ha abierto este grupo puesto que autenticación es un módulo muy necesitado para las votaciones.
 
