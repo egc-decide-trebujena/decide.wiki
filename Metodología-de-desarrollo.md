@@ -104,7 +104,7 @@ vez corregidos, mezclar dicha rama creada con la rama “main” creando una
 etiqueta tipo tag con la nueva versión ya corregida.
 
 En caso de que el error se detecte antes de la puesta en producción, se seguirá 
-el procedimiento descrito en el apartado de **Gestión de incidencias**.
+el procedimiento descrito en el apartado de _Gestión de incidencias_.
 
 Por último, se creará una rama para el milestone 2 con nombre “_milestone/M2_”.
 En esta rama se fusionarán todos los módulos, estén completados o no, con el
