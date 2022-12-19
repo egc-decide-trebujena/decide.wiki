@@ -23,8 +23,8 @@
 | [Cavero López, Francisco Javier](https://github.com/javiercavlop) | 83h 19min | 58 | 1838 | 23 | 18 | <ul><li>Oauth</li><li>Social Accounts</li><li>Loaddata</li><li>Traducción</li></u> |
 | [García Marín, José Luis](https://github.com/josgarmar31) | 68h 59min | 39 | 1123 | 14 | 15 | <ul><li>Inicio de sesión</li><li>Registro de usuarios</li><li>Edición de perfil</li><li>Eliminación de usuario</li><li>Traducción</li></u>|
 | [García Fernández, Alejandro](https://github.com/Alex-GF) | 72h 47min | 50 | 2724 | 40 | 15 | <ul><li>Interfaz traducible</li><li>Traducción</li></u> |
-| [Domínguez Garoz, Irene Xiang](https://github.com/irenedguez) | 60h | 23 | 1160 | 30 | 8 | <ul><li>Social Accounts</li><li>Traducción</li></u> |
-| **TOTAL** | 345h 6min | 200 | 7356 | 115 | 75 | |
+| [Domínguez Garoz, Irene Xiang](https://github.com/irenedguez) | 61h 03min | 23 | 1160 | 30 | 8 | <ul><li>Social Accounts</li><li>Traducción</li></u> |
+| **TOTAL** | 346h 9min | 200 | 7356 | 115 | 75 | |
 
 ## Integración con otros equipos
 
