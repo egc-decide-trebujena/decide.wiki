@@ -19,8 +19,8 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 | -- | :--: | :--: | :--: | :--: | :--: | -- |
-| [Cambron Tocados, Vicente](https://github.com/vicato2000) | 60h 01min | 30 | 511 | 8 | 19 |<ul><li>API Rest para usuarios</li><li>Traducción de páginas</li></u>|
-| [Cavero López, Francisco Javier](https://github.com/javiercavlop) | 83h 19min | 58 | 1838 | 23 | 18 | <ul><li>Oauth</li><li>Social Accounts</li><li>Loaddata</li><li>Traducción</li></u> |
+| [Cambron Tocados, Vicente](https://github.com/vicato2000) | 60h 01min | 30 | 511 | 8 | 19 |<ul><li>API Rest para usuarios</li><li>Traducción</li></u>|
+| [Cavero López, Francisco Javier](https://github.com/javiercavlop) | 83h 19min | 58 | 1838 | 23 | 18 | <ul><li>OAuth</li><li>Social Accounts</li><li>Loaddata</li><li>Traducción</li></u> |
 | [García Marín, José Luis](https://github.com/josgarmar31) | 68h 59min | 39 | 1123 | 14 | 15 | <ul><li>Inicio de sesión</li><li>Registro de usuarios</li><li>Edición de perfil</li><li>Eliminación de usuario</li><li>Traducción</li></u>|
 | [García Fernández, Alejandro](https://github.com/Alex-GF) | 72h 47min | 50 | 2724 | 40 | 15 | <ul><li>Interfaz traducible</li><li>Traducción</li></u> |
 | [Domínguez Garoz, Irene Xiang](https://github.com/irenedguez) | 61h 03min | 23 | 1160 | 30 | 8 | <ul><li>Social Accounts</li><li>Traducción</li></u> |
@@ -228,7 +228,32 @@ En resumen, se han desarrollado las siguientes funcionalidades:
 
 Nosotros seguimos la metodología de desarrollo común que hemos definido al inicio del proyecto.
 Por tanto durante el proceso de desarrollo nosotros usamos los siguientes apartados para
-completar exitosamente ese proceso.
+completar exitosamente ese proceso. Hemos usado las herramientas que nos proporciona GitHub 
+para gestionar todo este proceso adecuadamente.
+
+### Gestión de equipos
+
+Con respecto a la organización del equipo, hemos seguido un estrategía de
+ equipo democrático, ya que todos hemos tenido derecho a cambiar el código y libertad 
+de añadir los incrementos funcionales que hemos considerado oportunos. 
+ 
+Estamos formados por 3 equipos distintos. Cada uno cuenta con un coordinador, facilitando 
+la comunicación entre los equipos. Los coordinadores han sido:
+* Francisco Javier Cavero López (decide-part-trebujena-1)
+* Antonio Campos Gil (decide-part-trebujena-2)
+* Javier Terroba Orozco (decide-part-trebujena-3)
+ 
+Con respecto al medio de comunicación utilizamos dos: Whatsapp y Discord. En Whatsapp compartimos 
+un grupo con todos los integrantes de decide-trebujena, para plantear dudas o problemas. También 
+tenemos un grupo exclusivo para los miembros de nuestro equipo (comunicación interna del equipo). 
+En Discord, de forma general, compartimos canales de chat y de voz entre todos los grupos. Además, 
+contamos con canales de voz y de chat para cada equipo.
+ 
+En Github, contamos con una organización para todo el equipo y un repositorio común. Dentro de la 
+organización, estamos divididos por equipos (Teams de Github). También compartimos una wiki común 
+para la gestión de dependencias y la metodología, con su secciones por equipos donde se encuentran 
+los registros de incidencias, diarios de equipo y documentos de proyecto.
+
 
 ### Definición de hecho
 
