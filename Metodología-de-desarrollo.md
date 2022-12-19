@@ -37,7 +37,7 @@ siguientes 9 reglas:
 
 1. Separar el título del cuerpo con una línea en blanco. 
 2. Limitar el título a 70 caracteres.
-3. Escribir el título en mayúsculas (&lt;subject&gt;) añadiendo siempre una de las palabras reservadas según la metodología Karma al comienzo del mismo (&lt;type&gt;).
+3. Escribir el título en mayúsculas (&lt;subject&gt;) añadiendo siempre una de las palabras reservadas según la metodología Karma al comienzo del mismo (&lt;type&gt;). (Las mayúsculas son opcionales).
 4. No poner punto al final del título.
 5. Usar el modo imperativo en el título.
 6. Resumir el cuerpo (&lt;body&gt;) en 80 caracteres.
@@ -98,18 +98,13 @@ posibles conflictos que aparecieran y asegurándose que funciona todo antes de
 completar el merge.
 
 Para corregir errores y bugs en producción (rama “main”) crearemos una rama
-especial llamada “hotfix”. Dada la urgencia de corregirlos, el equipo de
+especial llamada “hotfix/nºIssue”. Dada la urgencia de corregirlos, el equipo de
 desarrollo se encargará de subsanarlos lo antes posible en dicha rama y, una
 vez corregidos, mezclar dicha rama creada con la rama “main” creando una
 etiqueta tipo tag con la nueva versión ya corregida.
 
-En caso de que el error se detecte antes de la puesta en producción, se creará
-una rama llamada “_bug/nºIssue_” donde el nºIssue se corresponderá con el
-nºIssue
-de la rama “_feature/nºIssue_” de la que proviene el error. El encargado de
-trabajar en dicha rama será el miembro que trabajó en la rama originaria del
-error, mientras que el encargado de revisarla será el que revisó la rama
-originaria del error en su momento.
+En caso de que el error se detecte antes de la puesta en producción, se seguirá 
+el procedimiento descrito en el apartado de **Gestión de incidencias**.
 
 Por último, se creará una rama para el milestone 2 con nombre “_milestone/M2_”.
 En esta rama se fusionarán todos los módulos, estén completados o no, con el
@@ -129,7 +124,8 @@ Para fusionar las ramas se seguirán distintas estrategias:
 
 * En el caso de que la fusión tenga como destino “_main_”, se requerirá de al
   menos tres revisiones (en este caso deberá haber al menos un revisor por cada
-  equipo que colabora en el proyecto).
+  equipo que colabora en el proyecto). Si se tratase de una rama de hotfix no se
+  requerirá que los revisores sean de distintos grupos pues se primará la rapidez.
 
 * En el caso de que la fusión tenga como destino “_milestone_” no se necesitará
   ninguna aprobación para la fusión de los cambios.
