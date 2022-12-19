@@ -461,9 +461,10 @@ Todas las incidencias se trabajarán como issues por lo que seguirán el ciclo d
 de las issues. Para los revisores de las incidencias específicas se intentará que se 
 sean personas de los grupos que abrieron la propia incidencia para asegurar que la 
 solución propuesta sea válida.
-Por ejemplo, el el equipo 3 implementa una funcionalidad y les pasa al equipo 2 esa funcionalidad para 
-que rediseñen las vistas. Hecho eso el equipo 2 pasa al equipo 1 esas vistas rediseñadas para que las 
-traduzcan. En este ejemplo podemos encontrar dos incidencias generales reales que han ocurrido durante
+Por ejemplo, un caso de gestión de incidencias sería el siguiente, el equipo 3 implementa 
+una funcionalidad y les pasa al equipo 2 esa funcionalidad para que rediseñen las vistas. 
+Hecho eso el equipo 2 pasa al equipo 1 esas vistas rediseñadas para que las traduzcan. 
+En este ejemplo podemos encontrar dos incidencias generales reales que han ocurrido durante
 el proyecto (el diseño por parte del grupo 2 y la traducción por el 1).
 
 
