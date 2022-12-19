@@ -602,19 +602,19 @@ Si hubiese algún fallo en producción (por ejemplo cambia la configuración del
 Si quedasen dudas sobre como funcionaría algo del proceso, en la metodología está desarrollado y detallado cada uno de los puntos que aparecen en el ejemplo.
 
 Para ejecutar el proyecto durante la realización de las issues se usarán las instrucciones de despliegue local que aparecen en el apartado de Entorno de desarrollo. En el caso de que se vayan a subir los cambios a GitHub se ejecutarán los siguientes comandos:
-'''
+```
 git add .
 git commit #(se rellena siguiendo la plantilla)
 git push
-'''
+```
 
 Para fusionar ramas se puede usar el editor web de GitHub o lanzar los siguientes comandos:
-'''
+```
 git checkout rama_en_la_que_quiero_fusionar #(destino)
 git pull
 git checkout rama_que_quiero_fusionar #(origen)
 git merge rama_en_la_que_quiero_fusionar
-'''
+```
 
 Se resolverían los conflictos y se subiría esos cambios siguiendo los comandos que se han definido arriba para subir los cambios durante el desarrollo de las tareas de las issues.
 
