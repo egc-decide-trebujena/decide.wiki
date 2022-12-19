@@ -5,7 +5,7 @@
 
 ## Miembros del equipo
 
-* [Botello Romero, Francisco](https://github.com/frabotrom)
+* [Botello Romero, Francisco](https://github.com/frabotrom) (Abandona el proyecto el 8/12/2022)
 * [Cambrón Tocados, Vicente](https://github.com/vicato2000)
 * [Cavero López, Francisco Javier](https://github.com/javiercavlop)
 * [Dominguez Garoz, Irene Xiang](https://github.com/irenedguez)
