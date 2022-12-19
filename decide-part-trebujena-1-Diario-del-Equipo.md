@@ -34,6 +34,7 @@ He resuelto las siguientes incidencias del registro de incidencias:
 * R-011: se puede eliminar usuarios haciendo uso del token.
 * R-012: se corrigieron unos tests que necesitaban login obligatorio.
 * R-013: se aplicó una solución inicial al problema de creación de género.
+* General: traducción census_create.html
 
 ### Cavero López, Francisco Javier
 He resuelto las siguientes incidencias del registro de incidencias:
@@ -42,7 +43,7 @@ He resuelto las siguientes incidencias del registro de incidencias:
 * R-007: se desplegó en Vagrant.
 * R-015: se ha actualizado el despligue Docker.
 * R-016: se ha explicado como realizar el inicio de sesión.
-* R-021: se añadieron la traducción de los mensajes de error que faltaban.
+* R-021: se añadieron las traducciones de los mensajes de error que faltaban.
 * General: traducción dashboard.html
 * General: traducción dashboard_with_pv.html
 * General: traducción main page_dashboard.html
@@ -50,12 +51,28 @@ He resuelto las siguientes incidencias del registro de incidencias:
 ### García Fernández, Alejandro
 He resuelto las siguientes incidencias del registro de incidencias:
 * General: traducción signup.html
-* General: traducción signan.html
-* General: traducción main page_dashboard.html
-* General: traducción main page_dashboard.html
-* General: traducción main page_dashboard.html
-* General: traducción main page_dashboard.html
-* General: traducción main page_dashboard.html
+* General: traducción signin.html
+* General: traducción census_details.html
+* General: traducción census_grouping.html
+* General: traducción census_reuse_form.html
+* General: traducción census.html
+* General: traducción export.html
+* General: traducción import.html
+* General: traducción mainpage.html
+
+### García Marín, José Luis
+He resuelto las siguientes incidencias del registro de incidencias:
+* General: editar perfil.
+* General: borrar cuenta de usuario.
+* General: añadir token de autenticación para poder hacer las votaciones y el recuento correctamente.
+* R-002: se hizo que la pantalla de inicio se mostrase siempre que estabas autenticado.
+* R-013: se añadió el campo género en el formulario de registro.
+* R-014: se añadió el campo género en el formulario de edición.
+* R-017: traducción del campo género en el registro.
+* R-018: traducción del campo género en el perfil.
+* R-019: se asignó el UserProfile a todos los usuarios que lo necesitaban.
+* R-020: se añadieron las traducciones de los mensajes de error.
+* General: traducción profile.html
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2022-01
