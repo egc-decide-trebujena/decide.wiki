@@ -203,6 +203,7 @@ Para la gestión de incidencias se distinguen dos tipos diferenciados de inciden
 * Incidencias específicas: son aquellas que surgen durante el desarrollo del proyecto.
   Cada equipo usará el Registro de incidencias propio para autoasignarse incidencias 
   o que otros grupos se las asignen.
+
 Todas las incidencias se trabajarán como issues por lo que seguirán el ciclo de vida 
 de las issues. Para los revisores de las incidencias específicas se intentará que se 
 sean personas de los grupos que abrieron la propia incidencia para asegurar que la 
