@@ -620,6 +620,8 @@ git merge rama_en_la_que_quiero_fusionar
 
 Se resolverían los conflictos y se subiría esos cambios siguiendo los comandos que se han definido más arriba para subir los cambios durante el desarrollo de las tareas de las issues.
 
+\* Cada vez que se hace un push a develop o se crea una tag de release se lanza el workflow del actions que lanza los tests y comprueba que pasen.
+
 ## Conclusiones y trabajo futuro
 Durante este proyecto hemos podido, por primera vez, trabajar en un equipo de grandes dimensiones lo que ha supuesto un gran reto para nosotros pues, aún estando divididos en subequipos y organizados (con un coordinador por subequipo), hemos sido consciente de la importancia de una comunicación continua entre todos los miembros del proyecto y no centrarnos solo en nuestro módulo y tareas. Así, hemos conocido cómo es integrarse con otros equipos, a veces desconocidos, y estar dependiendo unos de otros para poder acabar los objetivos y alcance marcado. También, hemos aprendido la importancia de tener un coordinador, encargado de ser el responsable de comunicarse con el resto de compañeros y estando presentes en todas las reuniones que se hacían de integració. Esto ha hecho que el subequipo al completo haya estado en todo momento alerta de lo que pasaba en el resto de subgrupos.
 
