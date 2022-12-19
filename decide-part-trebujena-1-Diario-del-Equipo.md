@@ -25,7 +25,7 @@
 ## Incidencias resueltas
 
 ### Cambrón Tocados, Vicente
-He resuelto las siguientes incidencias del registro de incidencias:
+He resuelto las siguientes incidencias:
 * R-001: la solución aplicada fue añadir una relación OneToOne a una nueva tabla que contenía el género.
 * R-004: se ha añadido un @login_required() redireccionando correctamente antes y después del login.
 * R-008: se crea un token tras el login con social accounts.
@@ -37,7 +37,7 @@ He resuelto las siguientes incidencias del registro de incidencias:
 * General: traducción census_create.html
 
 ### Cavero López, Francisco Javier
-He resuelto las siguientes incidencias del registro de incidencias:
+He resuelto las siguientes incidencias:
 * General: despliegue con Docker.
 * R-006: se arregló el views.py.
 * R-007: se desplegó en Vagrant.
@@ -49,7 +49,7 @@ He resuelto las siguientes incidencias del registro de incidencias:
 * General: traducción main page_dashboard.html
 
 ### Domínguez Garoz, Irene Xiang
-He resuelto las siguientes incidencias del registro de incidencias:
+He resuelto las siguientes incidencias:
 * General: traducción base.html
 * General: traducción booth.html
 * General: traducción export.html
@@ -59,7 +59,7 @@ He resuelto las siguientes incidencias del registro de incidencias:
 * General: traducción hello.html
 
 ### García Fernández, Alejandro
-He resuelto las siguientes incidencias del registro de incidencias:
+He resuelto las siguientes incidencias:
 * General: traducción signup.html
 * General: traducción signin.html
 * General: traducción census_details.html
@@ -71,7 +71,7 @@ He resuelto las siguientes incidencias del registro de incidencias:
 * General: traducción mainpage.html
 
 ### García Marín, José Luis
-He resuelto las siguientes incidencias del registro de incidencias:
+He resuelto las siguientes incidencias:
 * General: editar perfil.
 * General: borrar cuenta de usuario.
 * General: añadir token de autenticación para poder hacer las votaciones y el recuento correctamente.
