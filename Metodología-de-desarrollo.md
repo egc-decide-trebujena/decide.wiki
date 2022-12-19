@@ -113,7 +113,7 @@ del M2.
 
 Para fusionar las ramas se seguirán distintas estrategias:
 
-* En el caso de una fusión de una rama “_feature/nºIssue_” o “_bug/nºIssue_” a
+* En el caso de una fusión de una rama “_feature/nºIssue_” a
   “_module/nombreDelModulo_” se necesitará de la aprobación de al menos un
   revisor durante el pull request. Este tipo de rama será eliminada una vez
   haya sido fusionada.
@@ -150,7 +150,9 @@ El ciclo de vida de las issues será el siguiente:
 
 1. Se crea la issue en la columna New del tablero del proyecto.
 2. Se mueve la issue a la columna Backlog si se va a trabajar en ella durante
-   la iteración/milestone actual.
+   la iteración/milestone actual. Se dejarán en la columna Ready si por algún 
+   motivo está lista para entrar en la columna In Progress pero se tiene que 
+   esperar a que se termine alguna tarea de las que están en desarrollo.
 3. Cuando se crea la rama de la issue y se empieza a trabajar en ella, se pasa
    dicha issue a la columna In Progress. Los miembros del grupo solamente
    podrán tener una issue abierta asignada de esta columna (In Progress).
@@ -184,3 +186,16 @@ parches (Z) se pone a 0.
 
 La versión se indicará creando una etiqueta de tipo tag con el número de la
 versión cada vez que se actualice las ramas “_main_” o “_develop_”.
+
+### Gestión de incidencias
+Para la gestión de incidencias se distinguen dos tipos diferenciados de incidencias:
+* Incidencias generales: son aquellas que fueron consideradas a la hora de realizar el
+  diagrama de dependencias y que por tanto se conocía cuando iban a surgir, quién las
+  tenía que modificar y cuándo y dónde hacerlo.
+* Incidencias específicas: son aquellas que surgen durante el desarrollo del proyecto.
+  Cada equipo usará el Registro de incidencias propio para autoasignarse incidencias 
+  o que otros grupos se las asignen.
+Todas las incidencias se trabajarán como issues por lo que seguirán el ciclo de vida 
+de las issues. Para los revisores de las incidencias específicas se intentará que se 
+sean personas de los grupos que abrieron la propia incidencia para asegurar que la 
+solución propuesta sea válida.
