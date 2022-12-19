@@ -140,9 +140,6 @@ cambios a realizar o el problema encontrado en caso de encontrar errores.
 
 ### Política de issues
 
-Para agrupar mejor las distintas issues etiquetamos cada issue con una label
-personalizada con el nombre del módulo/subsistema al que pertenece la issue.
-
 El nombre de las issues vendrá determinado por el siguiente patrón:
 _“feature-nºIssue/NombreDeLaFuncionalidad_”.
 
@@ -162,6 +159,17 @@ El ciclo de vida de las issues será el siguiente:
 5. En el momento en que la funcionalidad a la que hace referencia la issue ha
    sido completada se cerrará dicha issue (el cierre lo realiza el encargado de
    fusionar los cambios) y se moverá, automáticamente, a la columna de Done.
+
+### Política de etiquetado
+
+Las issues es muy recomendable que sean etiquetadas para facilitar visualmente su localización.
+Nosotros definimos las siguientes etiquetas:
+
+* Enhacenment: para issues que traten mejoras/incrementos/correcciones.
+* Test: para issues que incluyan tests.
+* Bug: para issues que solucionen bugs/errores.
+* Wontfix: para issues en las que ya no se va a trabajar.
+* Duplicate: para issues duplicadas.
 
 ### Política de versionado
 
